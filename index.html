@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Katalog Referensi Material & Perkakas Proyek</title>
+  <title>Katalog Referensi Hardware & Komponen Komputer</title>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
   <style>
     :root {
@@ -12,7 +12,7 @@
       --bg: #f5f6f8;
       --card-bg: #ffffff;
       --text-main: #222222;
-      --text-muted: #666666;
+      --text-muted: #555555;
       --border: #e5e7eb;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
@@ -20,35 +20,60 @@
     header { background: var(--card-bg); border-bottom: 1px solid var(--border); padding: 1.75rem 1rem; text-align: center; }
     header h1 { font-size: 1.5rem; margin-bottom: 0.4rem; }
     header p { max-width: 680px; margin: 0 auto; color: var(--text-muted); font-size: 0.92rem; }
-    .controls { max-width: 1100px; margin: 1.25rem auto 0 auto; padding: 0 1rem; display: flex; gap: 0.75rem; flex-wrap: wrap; justify-content: center; }
+    .controls { max-width: 1140px; margin: 1.25rem auto 0 auto; padding: 0 1rem; display: flex; gap: 0.75rem; flex-wrap: wrap; justify-content: center; }
     .controls input, .controls select { padding: 0.65rem 1rem; border: 1px solid var(--border); border-radius: 8px; font-size: 0.95rem; background: #fff; min-width: 240px; }
-    .container { max-width: 1100px; margin: 1.25rem auto; padding: 0 1rem; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.25rem; }
+    .container { max-width: 1140px; margin: 1.25rem auto; padding: 0 1rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 1.25rem; align-items: start; }
     .card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
     .card.highlight { border: 2px solid var(--primary); box-shadow: 0 0 0 4px rgba(238, 77, 45, 0.15); }
-    .card-body { padding: 1.25rem; flex: 1; display: flex; flex-direction: column; }
+    .card-body { padding: 1.25rem; display: flex; flex-direction: column; }
     .badge { display: inline-block; align-self: flex-start; background: #fff1ee; color: var(--primary); font-size: 0.75rem; font-weight: 600; padding: 0.2rem 0.6rem; border-radius: 999px; margin-bottom: 0.6rem; }
-    .card-title { font-size: 1.08rem; font-weight: 700; margin-bottom: 0.4rem; }
-    .card-desc { font-size: 0.88rem; color: var(--text-muted); margin-bottom: 0.85rem; }
-    .card-price { font-size: 0.98rem; font-weight: 700; color: var(--primary); margin-top: auto; }
+    .card-title { font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem; }
+    .card-summary { font-size: 0.88rem; color: var(--text-muted); margin-bottom: 0.85rem; white-space: pre-line; }
+
+    /* Tabel Spesifikasi Teknis */
+    .spec-box { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; margin-bottom: 0.75rem; font-size: 0.82rem; }
+    .spec-table { width: 100%; border-collapse: collapse; }
+    .spec-table tr:nth-child(even) { background-color: #f9fafb; }
+    .spec-table td { padding: 0.45rem 0.65rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .spec-table tr:last-child td { border-bottom: none; }
+    .spec-label { font-weight: 600; color: var(--text-main); width: 42%; }
+    .spec-val { color: var(--text-muted); white-space: pre-line; }
+    .spec-hidden { display: none; }
+
+    .btn-toggle-spec {
+      background: none;
+      border: 1px dashed #ccc;
+      color: var(--text-main);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.4rem;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-bottom: 0.85rem;
+      transition: background 0.15s;
+    }
+    .btn-toggle-spec:hover { background: #f3f4f6; }
+
+    .card-price { font-size: 1rem; font-weight: 700; color: var(--primary); }
     .action-box { background: #fafafa; border-top: 1px solid var(--border); padding: 1rem 1.25rem; display: flex; align-items: center; gap: 1rem; }
     .qr-wrapper { background: #fff; padding: 6px; border: 1px solid var(--border); border-radius: 8px; flex-shrink: 0; }
     .action-info { flex: 1; display: flex; flex-direction: column; gap: 0.5rem; }
     .scan-hint { font-size: 0.78rem; color: var(--text-muted); line-height: 1.35; }
     .btn-shopee { display: block; text-align: center; background: var(--primary); color: #fff; text-decoration: none; font-size: 0.9rem; font-weight: 600; padding: 0.65rem 1rem; border-radius: 8px; }
     .btn-shopee:hover { background: var(--primary-hover); }
-    footer { max-width: 1100px; margin: 2.5rem auto 2rem auto; padding: 1.5rem 1rem 0 1rem; border-top: 1px solid var(--border); text-align: center; font-size: 0.82rem; color: var(--text-muted); }
+    footer { max-width: 1140px; margin: 2.5rem auto 2rem auto; padding: 1.5rem 1rem 0 1rem; border-top: 1px solid var(--border); text-align: center; font-size: 0.82rem; color: var(--text-muted); }
     footer p { margin-bottom: 0.4rem; }
   </style>
 </head>
 <body>
   <header>
-    <h1>Katalog Referensi Material & Perkakas</h1>
-    <p>Daftar spesifikasi dan referensi tautan pembelian peralatan kerja, komponen mekanik, serta kebutuhan estimasi proyek untuk memudahkan pencocokan anggaran.</p>
+    <h1>Katalog Referensi Hardware & Komponen Komputer</h1>
+    <p>Daftar spesifikasi teknis dan referensi tautan pembelian komponen PC, kartu grafis, laptop, serta perangkat jaringan untuk memudahkan pencocokan anggaran dan pengadaan perangkat keras.</p>
   </header>
 
   <div class="controls">
-    <input type="text" id="searchInput" placeholder="Cari nama barang atau spesifikasi...">
+    <input type="text" id="searchInput" placeholder="Cari nama barang, chipset, atau spesifikasi...">
     <select id="categoryFilter"><option value="all">Semua Kategori</option></select>
   </div>
 
@@ -59,27 +84,63 @@
   <footer>
     <p><strong>Pengungkapan Afiliasi (Affiliate Disclosure):</strong></p>
     <p>Halaman ini memuat tautan afiliasi Shopee. Pembelian melalui tautan atau pemindaian QR Code di situs ini dapat memberikan komisi bagi pengelola tanpa biaya tambahan bagi pembeli.</p>
-    <p>&copy; 2026 Katalog Referensi Proyek.</p>
+    <p>&copy; 2026 Katalog Referensi Hardware Komputer.</p>
   </footer>
 
   <script>
-    // DATA PRODUK (Akan kita isi dengan link asli di Tahap 3)
+    // =========================================================================
+    // DATA PRODUK
+    // Kamu bisa mengisi "summary" dengan paragraf bebas (pakai tanda `...`)
+    // dan "specs" dengan daftar [Label, Nilai] sebanyak apa pun.
+    // =========================================================================
     const PRODUCTS = [
       {
-        id: "bor-listrik-13mm",
-        category: "Perkakas Listrik",
-        title: "Mesin Bor Listrik Impact Drill 13mm Variable Speed",
-        description: "Daya 550W–650W, putaran bolak-balik (reversible), cocok untuk pengeboran besi, kayu, dan tembok ringan.",
-        priceRange: "Kisaran Rp 280.000 – Rp 420.000",
-        affiliateUrl: "https://shopee.co.id"
+        id: "asus-prime-rx9070xt-o16g",
+        category: "Kartu Grafis (VGA)",
+        title: "ASUS Prime Radeon RX 9070 XT OC Edition 16GB GDDR6",
+        summary: `Kartu grafis generasi terbaru berbasis arsitektur AMD Radeon RX 9070 XT dengan desain 2.5-slot yang ringkas untuk berbagai ukuran casing PC.
+
+Dilengkapi memori 16GB GDDR6 256-bit berkecepatan 20 Gbps serta dukungan antarmuka PCI Express 5.0 dan output hingga resolusi 8K (7680 x 4320).`,
+        specs: [
+          ["Model", "PRIME-RX9070XT-O16G"],
+          ["Graphic Engine", "AMD Radeon RX 9070 XT"],
+          ["Video Memory", "16GB GDDR6"],
+          ["Memory Speed", "20 Gbps"],
+          ["Memory Interface", "256-bit"],
+          ["Stream Processors", "4096"],
+          ["Bus Standard", "PCI Express 5.0"],
+          ["OpenGL", "OpenGL 4.6"],
+          ["Interface", "1x Native HDMI 2.1b\n3x Native DisplayPort 2.1a\nHDCP Support Yes (2.3)"],
+          ["Max Resolution", "Digital Max Resolution 7680 x 4320"],
+          ["Max Display", "4 Monitor"],
+          ["NVLink / Crossfire", "No"],
+          ["Dimensions", "312 x 130 x 50 mm (12.3 x 5.1 x 2.0 inch)"],
+          ["Slot", "2.5 Slot"],
+          ["Recommended PSU", "750W"],
+          ["Power Connectors", "3 x 8-pin"],
+          ["Accessories", "1 x Thank you card\n1 x Speedsetup Manual"],
+          ["Software", "ASUS GPU Tweak III & Drivers (via support site)"]
+        ],
+        priceRange: "26.935.000",
+        affiliateUrl: "https://s.shopee.co.id/6L6kXdVzHY"
       },
       {
-        id: "sigmat-digital-150mm",
-        category: "Alat Ukur",
-        title: "Jangka Sorong Digital Stainless Steel 150mm (0.01mm)",
-        description: "Kaliper ukur ketebalan dan diameter dalam/luar dengan layar LCD serta konversi satuan mm/inci.",
-        priceRange: "Kisaran Rp 85.000 – Rp 145.000",
-        affiliateUrl: "https://shopee.co.id"
+        id: "ssd-nvme-512gb",
+        category: "Storage (SSD/HDD)",
+        title: "KYO KAIZEN SSD M.2 NVMe 128GB 256GB 512GB 1TB PCIe Gen3 x4 2280 SSD NVMe Gen 3 M.2 NVMe M2 NVMe Garansi Resmi 5 Tahun",
+        summary: `SSD internal berkecepatan tinggi dengan antarmuka PCIe Gen3 untuk mempercepat booting sistem operasi dan loading aplikasi berat.`,
+        specs: [
+          ["Form Factor", "M.2 2280"],
+          ["Interface", "PCIe Express 3.0 x4 NVMe"],
+          ["Kapasitas", "128 / 256 / 512/ 1TB"],
+          ["Read Speed", "up to 1800Mbps Write Speed: up to 600Mbps"],
+          ["Dimensi", "80 mm x 22 mm x 2mm"],
+          ["NAND Type", "3D NAND FLASH"],
+          ["Power Consumption", "2~4 W"]
+          
+        ],
+        priceRange: "Kisaran Rp516.150 – Rp2.646.000",
+        affiliateUrl: "https://s.shopee.co.id/6VQAlylCwH"
       }
     ];
 
@@ -88,8 +149,6 @@
     const categoryFilter = document.getElementById("categoryFilter");
     const urlParams = new URLSearchParams(window.location.search);
     const highlightedId = urlParams.get("item");
-
-    // Deteksi otomatis apakah dibuka dari perangkat Mobile (Android/iOS) atau Desktop (Windows)
     const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
 
     const categories = [...new Set(PRODUCTS.map(p => p.category))];
@@ -100,6 +159,25 @@
       categoryFilter.appendChild(opt);
     });
 
+    // Fungsi buka/tutup tabel spesifikasi panjang
+    window.toggleSpecs = function(idx, totalRows) {
+      const hiddenRows = document.querySelectorAll(`.spec-row-${idx}.extra-row`);
+      const btn = document.getElementById(`btn-spec-${idx}`);
+      const isCurrentlyHidden = hiddenRows[0].classList.contains("spec-hidden");
+
+      hiddenRows.forEach(row => {
+        if (isCurrentlyHidden) {
+          row.classList.remove("spec-hidden");
+        } else {
+          row.classList.add("spec-hidden");
+        }
+      });
+
+      btn.textContent = isCurrentlyHidden
+        ? "Sembunyikan Spesifikasi Lengkap ▲"
+        : `Lihat Semua Spesifikasi (${totalRows} item) ▼`;
+    };
+
     function renderProducts(items) {
       gridEl.innerHTML = "";
       items.forEach((product, index) => {
@@ -109,7 +187,26 @@
         card.className = `card ${isHighlighted ? "highlight" : ""}`;
         card.id = `prod-${product.id}`;
 
-        // Jika dibuka di Android (HP), sembunyikan QR Code dan tampilkan tombol penuh
+        // Render tabel spesifikasi (tampilkan 5 baris awal, sisanya bisa di-expand)
+        let specsHtml = "";
+        if (product.specs && product.specs.length > 0) {
+          const rowsHtml = product.specs.map((pair, rIdx) => {
+            const extraClass = rIdx >= 5 ? "extra-row spec-hidden" : "";
+            return `<tr class="spec-row-${index} ${extraClass}">
+                      <td class="spec-label">${pair[0]}</td>
+                      <td class="spec-val">${pair[1]}</td>
+                    </tr>`;
+          }).join("");
+
+          const toggleBtnHtml = product.specs.length > 5
+            ? `<button type="button" class="btn-toggle-spec" id="btn-spec-${index}" onclick="toggleSpecs(${index}, ${product.specs.length})">
+                 Lihat Semua Spesifikasi (${product.specs.length} item) ▼
+               </button>`
+            : "";
+
+          specsHtml = `<div class="spec-box"><table class="spec-table"><tbody>${rowsHtml}</tbody></table></div>${toggleBtnHtml}`;
+        }
+
         const actionHtml = isMobile
           ? `<div class="action-box">
                <div class="action-info">
@@ -132,7 +229,8 @@
           <div class="card-body">
             <span class="badge">${product.category}</span>
             <h2 class="card-title">${product.title}</h2>
-            <p class="card-desc">${product.description}</p>
+            <p class="card-summary">${product.summary}</p>
+            ${specsHtml}
             <div class="card-price">${product.priceRange}</div>
           </div>
           ${actionHtml}
@@ -163,7 +261,10 @@
       const selectedCat = categoryFilter.value;
       const filtered = PRODUCTS.filter(p => {
         const matchCat = selectedCat === "all" || p.category === selectedCat;
-        const matchText = p.title.toLowerCase().includes(keyword) || p.description.toLowerCase().includes(keyword);
+        const specsText = (p.specs || []).map(s => s.join(" ")).join(" ").toLowerCase();
+        const matchText = p.title.toLowerCase().includes(keyword) ||
+                          p.summary.toLowerCase().includes(keyword) ||
+                          specsText.includes(keyword);
         return matchCat && matchText;
       });
       renderProducts(filtered);
