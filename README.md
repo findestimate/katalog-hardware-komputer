@@ -1,1 +1,0 @@
-# katalog-hardware-komputer
