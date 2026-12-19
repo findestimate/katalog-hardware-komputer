@@ -319,7 +319,7 @@
     "id": "vgen-rescue-sata-25",
     "category": "Storage (SSD/HDD)",
     "title": "V-GeN Rescue SSD SATA III 2.5 Inch (128GB / 256GB / 512GB)",
-    "image": "",
+    "image": "images/V-GeN Rescue SSD SATA III 2.5 Inch 512GB",
     "summary": "SSD internal V-GeN seri Rescue berukuran 2.5 inci dengan konsumsi daya rendah (low power consumption) dan ketahanan guncangan untuk penggunaan PC kantor maupun laptop.\n\nMendukung TRIM, Garbage Collection, S.M.A.R.T., NCQ, dan enkripsi AES 256-bit FDE dengan layanan garansi penggantian unit satu lawan satu.",
     "specs": [
       [
@@ -419,7 +419,7 @@
     "id": "kyo-kaizen-sata-25",
     "category": "Storage (SSD/HDD)",
     "title": "KYO KAIZEN SSD SATA III 2.5 Inch (120GB / 128GB / 240GB / 256GB / 512GB / 1TB)",
-    "image": "",
+    "image": "images/mat_17_7d6b03fd327e",
     "summary": "SSD internal KYO Kaizen 2.5 inci SATA III 6Gb/s dengan chip 3D NAND TLC Flash untuk akselerasi booting dan kinerja aplikasi hingga 10x lebih cepat dibanding HDD standar.\n\nDilengkapi dukungan S.M.A.R.T. serta TRIM dan dilindungi garansi resmi 5 tahun 1-to-1 replacement.",
     "specs": [
       [
