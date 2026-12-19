@@ -91,7 +91,7 @@
     "id": "ssd-nvme-512gb",
     "category": "Storage (SSD/HDD)",
     "title": "KYO KAIZEN SSD M.2 NVMe 128GB 256GB 512GB 1TB PCIe Gen3 x4 2280 SSD NVMe Gen 3 M.2 NVMe M2 NVMe Garansi Resmi 5 Tahun",
-    "image": "",
+    "image": "images/KYO KAIZEN SSD M.2 NVMe.jpg",
     "summary": "SSD internal berkecepatan tinggi dengan antarmuka PCIe Gen3 untuk mempercepat booting sistem operasi dan loading aplikasi berat.",
     "specs": [
       [
@@ -135,7 +135,7 @@
     "id": "team-mp44l-500gb",
     "category": "Storage (SSD/HDD)",
     "title": "TEAMGROUP MP44L 500GB M.2 PCIe 4.0 x4 NVMe SSD",
-    "image": "",
+    "image": "images/TEAMGROUP MP44L 500GB M.2 PCIe 4.0 x4 NVMe SSD.jpg",
     "summary": "SSD NVMe PCIe Gen4 x4 berukuran ringkas M.2 2280 dengan stiker pendingin berbahan graphene tipis (<1 mm) agar pembuangan panas tetap optimal di PC maupun laptop.\n\nMendukung SLC Cache, LDPC error correction, Windows TRIM, dan pemantauan S.M.A.R.T. untuk performa baca hingga 5.000 MB/s serta daya tahan 160 TBW dengan garansi 5 tahun.",
     "specs": [
       [
@@ -219,7 +219,7 @@
     "id": "rx7-ssd-sata-25",
     "category": "Storage (SSD/HDD)",
     "title": "RX7 SSD SATA III 2.5 Inch Plug & Play (128GB / 256GB / 512GB)",
-    "image": "",
+    "image": "images/ssd_rx7_512gb_.jpg",
     "summary": "SSD internal 2.5 inci SATA III 6Gb/s siap pakai (Plug & Play) dengan ketebalan tipis 7 mm untuk upgrade laptop maupun PC desktop.\n\nMenggunakan chip 3D NAND TLC dengan kecepatan baca hingga 550 MB/s serta dukungan fitur TRIM dan S.M.A.R.T. untuk menjaga keandalan sistem.",
     "specs": [
       [
@@ -319,7 +319,7 @@
     "id": "vgen-rescue-sata-25",
     "category": "Storage (SSD/HDD)",
     "title": "V-GeN Rescue SSD SATA III 2.5 Inch (128GB / 256GB / 512GB)",
-    "image": "",
+    "image": "images/V-GeN Rescue SSD SATA III 2.5 Inch 256GB.jpg",
     "summary": "SSD internal V-GeN seri Rescue berukuran 2.5 inci dengan konsumsi daya rendah (low power consumption) dan ketahanan guncangan untuk penggunaan PC kantor maupun laptop.\n\nMendukung TRIM, Garbage Collection, S.M.A.R.T., NCQ, dan enkripsi AES 256-bit FDE dengan layanan garansi penggantian unit satu lawan satu.",
     "specs": [
       [
@@ -419,7 +419,7 @@
     "id": "kyo-kaizen-sata-25",
     "category": "Storage (SSD/HDD)",
     "title": "KYO KAIZEN SSD SATA III 2.5 Inch (120GB / 128GB / 240GB / 256GB / 512GB / 1TB)",
-    "image": "",
+    "image": "images/ssd_kyo_sata_.jpg",
     "summary": "SSD internal KYO Kaizen 2.5 inci SATA III 6Gb/s dengan chip 3D NAND TLC Flash untuk akselerasi booting dan kinerja aplikasi hingga 10x lebih cepat dibanding HDD standar.\n\nDilengkapi dukungan S.M.A.R.T. serta TRIM dan dilindungi garansi resmi 5 tahun 1-to-1 replacement.",
     "specs": [
       [
