@@ -3,7 +3,7 @@
     "id": "asus-prime-rx9070xt-o16g",
     "category": "Kartu Grafis (VGA)",
     "title": "ASUS Prime Radeon RX 9070 XT OC Edition 16GB GDDR6",
-    "image": "",
+    "image": "images/vga-card/Expert Komputer Official Store -AMD Radeon RX 9070 XT.webp",
     "summary": "Kartu grafis generasi terbaru berbasis arsitektur AMD Radeon RX 9070 XT dengan desain 2.5-slot yang ringkas untuk berbagai ukuran casing PC.\n\nDilengkapi memori 16GB GDDR6 256-bit berkecepatan 20 Gbps serta dukungan antarmuka PCI Express 5.0 dan output hingga resolusi 8K (7680 x 4320).",
     "specs": [
       [
@@ -271,7 +271,7 @@
     "id": "vgen-platinum-sata-25",
     "category": "Storage (SSD/HDD)",
     "title": "V-GeN SSD Platinum SATA III 2.5 Inch (128GB / 256GB / 512GB)",
-    "image": "",
+    "image": "images/ssd/EAONLINE Official Store- V-GeN SSD Platinum SATA III 2.5 Inch.webp",
     "summary": "SSD internal V-GeN seri Platinum berantarmuka SATA III 6Gb/s untuk mempercepat booting sistem operasi, aplikasi kerja, dan transfer data harian di PC maupun laptop.\n\nDilengkapi dukungan TRIM, Garbage Collection, Write Cache, NCQ, S.M.A.R.T., serta enkripsi keamanan AES 256-bit FDE / TCG Opal V2.0.",
     "specs": [
       [
@@ -367,7 +367,7 @@
     "id": "colorful-ssd-sata-25",
     "category": "Storage (SSD/HDD)",
     "title": "COLORFUL SSD SATA III 2.5 Inch 3D NAND TLC (128GB / 256GB)",
-    "image": "",
+    "image": "images/ssd/Pusat Hard Drive - COLORFUL SSD 128GB SATA III 2.5 Inch.jpg",
     "summary": "SSD internal 2.5 inci berantarmuka SATA III 6Gb/s dengan chip 3D NAND Flash TLC untuk meningkatkan responsivitas sistem dan kecepatan baca/tulis dibanding HDD konvensional.\n\nDesain ramping 7 mm yang hemat daya, senyap (0 dB), serta tahan guncangan hingga 1500G untuk laptop maupun desktop.",
     "specs": [
       [
@@ -471,7 +471,7 @@
     "id": "adata-su650-256gb",
     "category": "Storage (SSD/HDD)",
     "title": "images/ADATA Ultimate SU650 256GB SATA III 2.5 Inch SSD.jpg",
-    "image": "",
+    "image": "images/ssd/ADATA Ultimate SU650 256GB SATA III 2.5 Inch SSD.jpg",
     "summary": "SSD internal ADATA Ultimate SU650 256GB berbasis 3D NAND Flash dan controller berkecepatan tinggi dengan performa baca hingga 520 MB/s dan tulis hingga 450 MB/s.\n\nMengusung teknologi SLC Caching, koreksi kesalahan LDPC ECC, serta dukungan software ADATA SSD Toolbox dan Migration Utility.",
     "specs": [
       [
