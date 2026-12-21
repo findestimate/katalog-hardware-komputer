@@ -91,7 +91,7 @@
     "id": "KYO KAIZEN SSD M.2 NVMe",
     "category": "Storage (SSD/HDD)",
     "title": "KYO KAIZEN SSD M.2 NVMe 128GB 256GB 512GB 1TB PCIe Gen3 x4 2280 SSD NVMe Gen 3 M.2 NVMe M2 NVMe Garansi Resmi 5 Tahun",
-    "image": "images//ssd/KYO Indonesia Official Store - KYO KAIZEN SSD M.2 NVMe.webp",
+    "image": "images/ssd/KYO Indonesia Official Store - KYO KAIZEN SSD M.2 NVMe.webp",
     "summary": "SSD internal berkecepatan tinggi dengan antarmuka PCIe Gen3 untuk mempercepat booting sistem operasi dan loading aplikasi berat.",
     "specs": [
       [
@@ -524,6 +524,534 @@
       {
         "market": "shopee",
         "url": "https://s.shopee.co.id/7fc8T2XaTV"
+      }
+    ]
+  },
+  {
+    "id": "amd-ryzen-7-7800x3d-tray",
+    "category": "Processor (CPU)",
+    "title": "Processor AMD Ryzen 7 7800X3D TRAY (Socket AMD AM5)",
+    "image": "images/Processor/amd/AMD Ryzen 7 7800X3D TRAY.webp",
+    "summary": "Prosesor desktop gaming flagship berbasis arsitektur Zen 4 (TSMC 5nm) dengan teknologi AMD 3D V-Cache berkapasitas L3 Cache 96 MB untuk performa gaming latensi rendah.\n\nDibekali 8 core / 16 thread, base clock 4.2 GHz, boost hingga 5.0 GHz, dukungan memori DDR5, PCIe 5.0, serta grafis terintegrasi AMD Radeon Graphics (2 core). Unit varian TRAY (tanpa cooler bawaan, disarankan liquid cooler).",
+    "specs": [
+      [
+        "Arsitektur / Socket",
+        "Zen 4 | Socket AM5"
+      ],
+      [
+        "Core / Thread",
+        "8 Core / 16 Thread"
+      ],
+      [
+        "Base / Max Boost Clock",
+        "4.2 GHz / Up to 5.0 GHz"
+      ],
+      [
+        "Cache (L2 / L3)",
+        "8 MB L2 / 96 MB L3 (3D V-Cache)"
+      ],
+      [
+        "Default TDP",
+        "120W"
+      ],
+      [
+        "Litografi",
+        "TSMC 5nm FinFET (CCD) / 6nm (IOD)"
+      ],
+      [
+        "Dukungan Memori",
+        "DDR5 Dual-Channel (hingga DDR5-5200 / EXPO)"
+      ],
+      [
+        "PCI Express",
+        "PCIe 5.0 (28/24 lanes)"
+      ],
+      [
+        "Grafis Terintegrasi",
+        "AMD Radeon Graphics (2 Core, 2200 MHz)"
+      ],
+      [
+        "Suhu Maks (Tjmax)",
+        "89°C"
+      ],
+      [
+        "Paket Penjualan",
+        "TRAY (Tanpa cooler)"
+      ]
+    ],
+    "priceRange": "Rp6.057.000",
+    "links": [
+      {
+        "market": "shopee",
+        "url": "https://s.shopee.co.id/7pvlClRrQA"
+      }
+    ]
+  },
+  {
+    "id": "amd-ryzen-5-5600-tray",
+    "category": "Processor (CPU)",
+    "title": "AMD CPU PROCESSOR RYZEN 5 5600 (6C/12T + 3.5-4.4GHZ) 32MB CACHE TDP 65W AM4 TRAY",
+    "image": "images/Processor/amd/AMD RYZEN 5 5600.webp",
+    "summary": "Prosesor desktop kelas menengah berbasis arsitektur Zen 3 (7nm, codename Vermeer) untuk platform Socket AM4 dengan 6 core / 12 thread dan L3 Cache besar 32 MB.\n\nCocok untuk PC gaming dan produktivitas dengan TDP efisien 65W serta dukungan PCIe 4.0 dan memori DDR4-3200. Tidak memiliki grafis terintegrasi (wajib memakai VGA/GPU diskrit). Varian TRAY (tanpa cooler).",
+    "specs": [
+      [
+        "Arsitektur / Socket",
+        "Zen 3 (Vermeer) | Socket AM4"
+      ],
+      [
+        "Core / Thread",
+        "6 Core / 12 Thread"
+      ],
+      [
+        "Base / Max Boost Clock",
+        "3.5 GHz / Up to 4.4 GHz"
+      ],
+      [
+        "Cache (L2 / L3)",
+        "3 MB L2 / 32 MB L3"
+      ],
+      [
+        "Default TDP",
+        "65W"
+      ],
+      [
+        "Litografi",
+        "TSMC 7nm"
+      ],
+      [
+        "Dukungan Memori",
+        "DDR4-3200 Dual-Channel"
+      ],
+      [
+        "PCI Express",
+        "PCIe 4.0 (20 lanes)"
+      ],
+      [
+        "Grafis Terintegrasi",
+        "Tidak ada (Wajib GPU diskrit)"
+      ],
+      [
+        "Suhu Maks (Tjmax)",
+        "90°C"
+      ],
+      [
+        "Paket Penjualan",
+        "TRAY (Tanpa cooler)"
+      ]
+    ],
+    "priceRange": "Rp2.159.000",
+    "links": [
+      {
+        "market": "shopee",
+        "url": "https://s.shopee.co.id/50bZqO7wsk"
+      }
+    ]
+  },
+  {
+    "id": "intel-core-i5-2400-tray",
+    "category": "Processor (CPU)",
+    "title": "Prosesor Intel Core i5 2400 Tray 3.1Ghz - Tanpa Fan",
+    "image": "images/Processor/intel/Intel Core i5 2400 Tray 3.1Ghz.webp",
+    "summary": "Prosesor desktop Intel Core generasi ke-2 (Sandy Bridge) dengan 4 core / 4 thread, frekuensi dasar 3.1 GHz (Turbo Boost hingga 3.4 GHz), dan Intel Smart Cache 6 MB.\n\nMenggunakan socket LGA 1155 dengan dukungan memori DDR3-1066/1333 hingga 32 GB dan TDP 95W. Varian TRAY tanpa fan.",
+    "specs": [
+      [
+        "Arsitektur / Socket",
+        "Sandy Bridge (2nd Gen) | LGA 1155"
+      ],
+      [
+        "Core / Thread",
+        "4 Core / 4 Thread"
+      ],
+      [
+        "Base / Max Turbo Clock",
+        "3.1 GHz / Up to 3.4 GHz"
+      ],
+      [
+        "Cache",
+        "6 MB Intel Smart Cache"
+      ],
+      [
+        "TDP",
+        "95W"
+      ],
+      [
+        "Litografi",
+        "32 nm"
+      ],
+      [
+        "Dukungan Memori",
+        "DDR3 1066/1333 MHz (Maks. 32 GB, Dual-Channel)"
+      ],
+      [
+        "PCI Express",
+        "PCIe 2.0 (16 lanes)"
+      ],
+      [
+        "Suhu Maks (Tcase)",
+        "72.6°C"
+      ],
+      [
+        "Paket Penjualan",
+        "TRAY (Tanpa fan)"
+      ]
+    ],
+    "priceRange": "Rp227.000",
+    "links": [
+      {
+        "market": "shopee",
+        "url": "https://s.shopee.co.id/7fcL1a0QR8"
+      }
+    ]
+  },
+  {
+    "id": "amd-ryzen-5-5500-box",
+    "category": "Processor (CPU)",
+    "title": "Processor AMD AM4 Ryzen 5 5500 Box Wraith Cooler by EMD",
+    "image": "images/Processor/amd/IT-Shop-AMD AM4 Ryzen 5 5500.webp",
+    "summary": "Prosesor desktop AMD Ryzen 5 seri 5000 berbasis arsitektur Zen 3 (codename Cezanne, 7nm) untuk Socket AM4 dengan 6 core / 12 thread, base clock 3.6 GHz, dan boost hingga 4.2 GHz.\n\nIdeal untuk rakitan PC gaming dan kerja harian yang ekonomis dengan L3 Cache 16 MB, TDP 65W, dan dukungan PCIe 3.0. Paket BOX sudah termasuk cooler AMD Wraith Stealth (membutuhkan VGA/GPU diskrit).",
+    "specs": [
+      [
+        "Arsitektur / Socket",
+        "Zen 3 (Cezanne) | Socket AM4"
+      ],
+      [
+        "Core / Thread",
+        "6 Core / 12 Thread"
+      ],
+      [
+        "Base / Max Boost Clock",
+        "3.6 GHz / Up to 4.2 GHz"
+      ],
+      [
+        "Cache (L2 / L3)",
+        "3 MB L2 / 16 MB L3"
+      ],
+      [
+        "Default TDP",
+        "65W"
+      ],
+      [
+        "Litografi",
+        "TSMC 7nm FinFET"
+      ],
+      [
+        "Dukungan Memori",
+        "DDR4-3200 Dual-Channel (Maks. 128 GB)"
+      ],
+      [
+        "PCI Express",
+        "PCIe 3.0 (24/20 lanes)"
+      ],
+      [
+        "Grafis Terintegrasi",
+        "Tidak ada (Wajib GPU diskrit)"
+      ],
+      [
+        "Suhu Maks (Tjmax)",
+        "90°C"
+      ],
+      [
+        "Paket Penjualan",
+        "BOX + AMD Wraith Stealth Cooler"
+      ]
+    ],
+    "priceRange": "Rp1.800.000",
+    "links": [
+      {
+        "market": "shopee",
+        "url": "https://s.shopee.co.id/3LTLrujXHk"
+      }
+    ]
+  },
+  {
+    "id": "amd-ryzen-5-3400g-box",
+    "category": "Processor (CPU)",
+    "title": "Processor AMD AM4 Ryzen 5 3400G Box Wraith Cooler",
+    "image": "images/Processor/amd/IT-Shop-AMD AM4 Ryzen 5 3400G.webp",
+    "summary": "Prosesor APU desktop AMD Ryzen 5 berbasis arsitektur Zen+ (12nm, codename Picasso) dengan 4 core / 8 thread serta grafis terintegrasi AMD Radeon RX Vega 11.\n\nCocok untuk PC kantor, multimedia, dan gaming kasual tanpa kartu grafis tambahan. Berjalan pada base clock 3.7 GHz, boost hingga 4.2 GHz, TDP 65W, dan paket BOX lengkap dengan Wraith Cooler.",
+    "specs": [
+      [
+        "Arsitektur / Socket",
+        "Zen+ (Picasso) | Socket AM4"
+      ],
+      [
+        "Core / Thread",
+        "4 Core / 8 Thread"
+      ],
+      [
+        "Base / Max Boost Clock",
+        "3.7 GHz / Up to 4.2 GHz"
+      ],
+      [
+        "Cache (L2 / L3)",
+        "2 MB L2 / 4 MB L3"
+      ],
+      [
+        "Default TDP",
+        "65W"
+      ],
+      [
+        "Litografi",
+        "12 nm"
+      ],
+      [
+        "Dukungan Memori",
+        "DDR4-2933 Dual-Channel"
+      ],
+      [
+        "PCI Express",
+        "PCIe 3.0"
+      ],
+      [
+        "Grafis Terintegrasi",
+        "AMD Radeon RX Vega 11 Graphics"
+      ],
+      [
+        "Suhu Maks (Tjmax)",
+        "95°C"
+      ],
+      [
+        "Paket Penjualan",
+        "BOX + Wraith Cooler"
+      ]
+    ],
+    "priceRange": "Rp1.330.000",
+    "links": [
+      {
+        "market": "shopee",
+        "url": "https://s.shopee.co.id/9V3zDXj2MS"
+      }
+    ]
+  },
+  {
+    "id": "intel-core-i5-4460-bekas",
+    "category": "Processor (CPU)",
+    "title": "Processor Intel Core i5 - 4460 3.320GHZ - Processor i5 Gen 4 Lga 1150 Free Fun Processor",
+    "image": "images/Processor/intel/PAD_Comp-Intel Core i5 - 4460.webp",
+    "summary": "Kondisi bekas. Prosesor desktop Intel Core generasi ke-4 (Haswell, 22nm) dengan 4 core / 4 thread, base clock 3.2 GHz (Turbo Boost hingga 3.4 GHz), dan 6 MB L3 Cache untuk socket LGA 1150.\n\nDilengkapi grafis terintegrasi Intel HD Graphics 4600, dukungan memori DDR3 hingga 32 GB, dan TDP 84W. Bonus fan processor.",
+    "specs": [
+      [
+        "Kondisi",
+        "Bekas"
+      ],
+      [
+        "Arsitektur / Socket",
+        "Haswell (4th Gen) | LGA 1150"
+      ],
+      [
+        "Core / Thread",
+        "4 Core / 4 Thread"
+      ],
+      [
+        "Base / Max Turbo Clock",
+        "3.2 GHz / Up to 3.4 GHz"
+      ],
+      [
+        "Cache",
+        "6 MB L3 Smart Cache"
+      ],
+      [
+        "TDP",
+        "84W"
+      ],
+      [
+        "Litografi",
+        "22 nm"
+      ],
+      [
+        "Dukungan Memori",
+        "DDR3 (Maks. 32 GB, Dual-Channel)"
+      ],
+      [
+        "PCI Express",
+        "PCIe 3.0 (16 lanes)"
+      ],
+      [
+        "Grafis Terintegrasi",
+        "Intel HD Graphics 4600"
+      ],
+      [
+        "Paket Penjualan",
+        "Unit + Free Fan"
+      ]
+    ],
+    "priceRange": "Rp388.500",
+    "links": [
+      {
+        "market": "shopee",
+        "url": "https://s.shopee.co.id/AUwWPijwj8"
+      }
+    ]
+  },
+  {
+    "id": "intel-core-i3-4160-4170-bekas",
+    "category": "Processor (CPU)",
+    "title": "Processor Intel Core i3 GEN 4 CORE I3 4160 CORE I3 4170 processor gen 4 socket 1150 haswell tray dengan fan",
+    "image": "images/Processor/intel/scIT_id-CORE I3 4160.webp",
+    "summary": "Kondisi bekas. Prosesor desktop Intel Core i3 generasi ke-4 (Haswell, 22nm) dengan 2 core / 4 thread (Hyper-Threading), 3 MB L3 Cache, dan TDP hemat daya 54W untuk socket LGA 1150.\n\nVarian i3-4160 berjalan pada clock 3.6 GHz, sedangkan i3-4170 berjalan pada 3.7 GHz. Dilengkapi grafis terintegrasi Intel HD Graphics 4400 dan sudah termasuk fan.",
+    "specs": [
+      [
+        "Kondisi",
+        "Bekas"
+      ],
+      [
+        "Arsitektur / Socket",
+        "Haswell (4th Gen) | LGA 1150"
+      ],
+      [
+        "Core / Thread",
+        "2 Core / 4 Thread (Hyper-Threading)"
+      ],
+      [
+        "Base Clock",
+        "3.6 GHz (i3-4160) / 3.7 GHz (i3-4170)"
+      ],
+      [
+        "Cache",
+        "3 MB L3 Smart Cache"
+      ],
+      [
+        "TDP",
+        "54W"
+      ],
+      [
+        "Litografi",
+        "22 nm"
+      ],
+      [
+        "Dukungan Memori",
+        "DDR3 (Maks. 32 GB, Dual-Channel)"
+      ],
+      [
+        "PCI Express",
+        "PCIe 3.0 (16 lanes)"
+      ],
+      [
+        "Grafis Terintegrasi",
+        "Intel HD Graphics 4400"
+      ],
+      [
+        "Paket Penjualan",
+        "Tray + Fan"
+      ]
+    ],
+    "priceRange": "Rp124.000",
+    "links": [
+      {
+        "market": "shopee",
+        "url": "https://s.shopee.co.id/40j2g7Qbfd"
+      }
+    ]
+  },
+  {
+    "id": "intel-core-i5-14400f-box",
+    "category": "Processor (CPU)",
+    "title": "Processor Intel Core i5-14400F Box 4.70GHz LGA1700 - Intel i5 14400F",
+    "image": "images/Processor/intel/DBKlik-Intel Core i5-14400F.webp",
+    "summary": "Prosesor desktop Intel Core generasi ke-14 (Raptor Lake Refresh) dengan desain hybrid 10 core (6 P-Core + 4 E-Core) / 16 thread, max turbo boost hingga 4.7 GHz, dan 20 MB Intel Smart Cache.\n\nMendukung memori DDR5-4800 atau DDR4-3200 hingga 192 GB serta antarmuka PCIe 5.0 & 4.0 untuk gaming maupun multitasking modern. Seri F tidak memiliki grafis terintegrasi (wajib menggunakan GPU diskrit).",
+    "specs": [
+      [
+        "Arsitektur / Socket",
+        "Raptor Lake Refresh (14th Gen) | LGA 1700"
+      ],
+      [
+        "Core / Thread",
+        "10 Core (6P + 4E) / 16 Thread"
+      ],
+      [
+        "Base / Max Turbo Clock",
+        "P-Core 2.5 GHz / Up to 4.7 GHz (E-Core Base 1.8 / Max 3.5 GHz)"
+      ],
+      [
+        "Cache (L2 / L3)",
+        "9.5 MB L2 / 20 MB Intel Smart Cache"
+      ],
+      [
+        "Power (Base / Max Turbo)",
+        "65W / 148W MTP"
+      ],
+      [
+        "Dukungan Memori",
+        "DDR5-4800 / DDR4-3200 (Maks. 192 GB, Dual-Channel)"
+      ],
+      [
+        "PCI Express",
+        "PCIe 5.0 & 4.0 (20 CPU lanes)"
+      ],
+      [
+        "Grafis Terintegrasi",
+        "Tidak ada (Seri F, wajib GPU diskrit)"
+      ],
+      [
+        "Suhu Maks (Tjmax)",
+        "100°C"
+      ],
+      [
+        "Paket Penjualan",
+        "BOX"
+      ]
+    ],
+    "priceRange": "Rp3.486.000",
+    "links": [
+      {
+        "market": "shopee",
+        "url": "https://s.shopee.co.id/7Ag4SBOqzs"
+      }
+    ]
+  },
+  {
+    "id": "intel-core-i5-4570-4590-bekas",
+    "category": "Processor (CPU)",
+    "title": "Processor Intel Core i5-4570/4590 Gen4 Socket LGA 1150 QuadCore 3.70GHz + Free Fan",
+    "image": "images/Processor/intel/cybercompany-Intel Core i5-4570.webp",
+    "summary": "Kondisi bekas/rekondisi (Grade A, garansi 1 tahun). Prosesor desktop Intel Core i5 generasi ke-4 (Haswell / Haswell Refresh) quad-core untuk socket LGA 1150 dengan grafis terintegrasi Intel HD Graphics 4600 dan TDP 84W.\n\nVarian harga: i5-4570 tanpa fan Rp384.000 | i5-4590 tanpa fan Rp408.000 | i5-4590 dengan fan Rp444.000 (unit telah lolos QC Windows Dxdiag & CPU-Z).",
+    "specs": [
+      [
+        "Kondisi & Garansi",
+        "Bekas / Rekondisi Grade A | Garansi 1 Tahun"
+      ],
+      [
+        "Arsitektur / Socket",
+        "Haswell / Haswell Refresh (4th Gen) | LGA 1150"
+      ],
+      [
+        "Core / Thread",
+        "4 Core / 4 Thread"
+      ],
+      [
+        "Frekuensi (i5-4570)",
+        "3.20 GHz Base / Up to 3.60 GHz Turbo"
+      ],
+      [
+        "Frekuensi (i5-4590)",
+        "3.30 GHz Base / Up to 3.70 GHz Turbo"
+      ],
+      [
+        "Cache",
+        "6 MB Intel Smart Cache"
+      ],
+      [
+        "TDP",
+        "84W"
+      ],
+      [
+        "Grafis Terintegrasi",
+        "Intel HD Graphics 4600"
+      ],
+      [
+        "Varian & Harga",
+        "i5-4570 Tanpa Fan: Rp384.000 | i5-4590 Tanpa Fan: Rp408.000 | i5-4590 +Fan: Rp444.000"
+      ],
+      [
+        "Kompatibilitas Chipset",
+        "H81, B85, H87, Z97, dll."
+      ]
+    ],
+    "priceRange": "Kisaran Rp384.000 – Rp444.000",
+    "links": [
+      {
+        "market": "shopee",
+        "url": "https://s.shopee.co.id/A00FplIryg"
       }
     ]
   }
