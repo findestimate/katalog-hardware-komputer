@@ -1,0 +1,10 @@
+{
+  "files": [
+    "./data/kartu-grafis-vga.json",
+    "./data/motherboard.json",
+    "./data/power-supply-psu.json",
+    "./data/processor-cpu.json",
+    "./data/ram-memory.json",
+    "./data/storage-ssd-hdd.json"
+  ]
+}
