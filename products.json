@@ -1060,7 +1060,7 @@
     "category": "RAM (Memory)",
     "title": "AISURIX DDR3 8GB 16GB RAM 1600Mhz 2666Mhz DDR4 3200Mhz Desktop Memory",
     "image": "images/ram/AISURIX - RAM DDR3 - 4.webp",
-    "summary": "RAM (Memory) dari AISURIX ID (Kota Tangerang).",
+    "summary": "Memori desktop (LongDIMM / U-DIMM) merek AISURIX tersedia dalam varian DDR3 dan DDR4 sesuai pilihan:\n• Tipe Memori: DDR3 (1600 MHz / 2666 MHz) atau DDR4 (3200 MHz) sesuai varian\n• Kapasitas: 8GB (sesuai varian yang dipilih)\n• Form Factor: Desktop DIMM / LongDIMM\n• Non-ECC, Unbuffered — cocok untuk upgrade PC desktop kompatibel.\nCatatan: Pastikan motherboard mendukung tipe DDR dan kecepatan varian yang dipilih.",
     "specs": [
       [
         "Kode FES",
@@ -1108,7 +1108,7 @@
     "category": "RAM (Memory)",
     "title": "RAM PC KINGSTON HYPERX FURY DDR4 8GB 2666MHz PC 21300 1.2v ORI RAM GAMING KOMPUTER DDR4 8GB LONGDIMM",
     "image": "images/ram/RAJA RAM - KINGSTON HYPERX FURY DDR4 8GB.webp",
-    "summary": "RAM (Memory) dari RAJA RAM NUSANTARA (Kota Jakarta Utara).",
+    "summary": "Kingston HyperX FURY DDR4 8GB 2666MHz (seri HX426C16FB3/8) — memori PC desktop performa tinggi dengan heat spreader low-profile.\n• Kapasitas: 8GB (1x8GB, 1Rx8)\n• Tipe / Form Factor: DDR4 288-Pin DIMM (LongDIMM)\n• Kecepatan: 2666MHz (PC4-21300)\n• CAS Latency / Timing: CL16-18-18\n• Tegangan: 1.2V (hemat daya & suhu rendah)\n• Fitur: Intel XMP 2.0, Plug N Play automatic overclocking\n• Dimensi: 133.35 x 34.1 x 7.2 mm (termasuk heatsink)\n• Suhu Operasi: 0°C s/d +85°C",
     "specs": [
       [
         "Kode FES",
@@ -1136,7 +1136,7 @@
     "category": "RAM (Memory)",
     "title": "RAM LAPTOP SAMSUNG DDR4 8GB 3200MHz PC 25600 1.2v ORI GAMING RAM SODIMM DDR4 8GB",
     "image": "images/ram/RAJA RAM - SAMSUNG DDR4 8GB 3200MHz sodimm.webp",
-    "summary": "RAM (Memory) dari RAJA RAM NUSANTARA (Kota Jakarta Utara).",
+    "summary": "Samsung DDR4 8GB 3200MHz SO-DIMM (PC4-25600) — modul memori OEM untuk laptop/notebook, AIO PC, dan mini PC.\n• Kapasitas: 8GB (1x8GB, 1Rx8)\n• Tipe / Form Factor: DDR4 260-Pin SO-DIMM\n• Kecepatan: 3200MHz (PC4-25600)\n• CAS Latency: CL22\n• Tegangan: 1.2V\n• ECC / Buffered: Non-ECC, Unbuffered",
     "specs": [
       [
         "Kode FES",
@@ -1244,7 +1244,7 @@
     "category": "RAM (Memory)",
     "title": "RAM PC KINGSTON HYPERX FURY DDR3 8GB 1600MHz PC 12800 1.5v ORI GAMING RAM KOMPUTER DDR3 8GB LONGDIMM",
     "image": "images/ram/RAJA RAM - KINGSTON HYPERX FURY DDR3 8GB.webp",
-    "summary": "RAM (Memory) dari RAJA RAM NUSANTARA (Kota Jakarta Utara).",
+    "summary": "Kingston HyperX FURY DDR3 8GB 1600MHz (PC3-12800) — memori PC desktop dengan desain heat spreader asimetris.\n• Kapasitas: 8GB (1x8GB)\n• Tipe / Form Factor: DDR3 240-Pin DIMM (LongDIMM)\n• Kecepatan: 1600MHz (PC3-12800)\n• CAS Latency: CL9-10-9 / CL10 (sesuai standar seri FURY DDR3)\n• Tegangan: 1.5V\n• Fitur: Plug N Play automatic overclocking, Dual Channel compatible\n• Dimensi: 133.35 x 32.8 mm\n• Suhu Operasi: 0°C s/d +85°C",
     "specs": [
       [
         "Kode FES",
@@ -1272,7 +1272,7 @@
     "category": "RAM (Memory)",
     "title": "[PROMO FREEBIES] TEAM ELITE RAM SODIMM DDR5 8GB 5600MHZ",
     "image": "images/ram/T-FORCE-TEAM ELITE RAM SODIMM DDR5 8GB 5600MHZ.webp",
-    "summary": "RAM (Memory) dari T-FORCE Official Store (Kota Jakarta Utara).",
+    "summary": "TEAMGROUP ELITE DDR5 8GB 5600MHz SO-DIMM (TED58G5600C46A-S016) — memori laptop generasi DDR5 untuk efisiensi daya dan multitasking lebih cepat.\n• Kapasitas: 8GB (1x8GB)\n• Tipe / Form Factor: DDR5 SO-DIMM (30 x 70 mm)\n• Kecepatan: 5600MHz\n• CAS Latency: CL46\n• Tegangan: 1.1V (dilengkapi PMIC terintegrasi)\n• Stabilitas: Mendukung On-Die ECC (koreksi sel DRAM otomatis)\n• Struktur: 32 bank (8 bank group) — akses data lebih optimal dibanding DDR4",
     "specs": [
       [
         "Kode FES",
@@ -1328,7 +1328,7 @@
     "category": "RAM (Memory)",
     "title": "RAM LAPTOP SAMSUNG DDR3 8GB 1333MHz PC 10600 1.5v ORI RAM SODIMM DDR3 8GB",
     "image": "images/ram/RAJA RAM - SAMSUNG DDR3 8GB 1333MHz sodimm.webp",
-    "summary": "RAM (Memory) dari RAJA RAM NUSANTARA (Kota Jakarta Utara).",
+    "summary": "Samsung DDR3 8GB 1333MHz SO-DIMM (PC3-10600) — modul memori untuk upgrade laptop/notebook DDR3.\n• Kapasitas: 8GB (1x8GB)\n• Tipe / Form Factor: DDR3 204-Pin SO-DIMM\n• Kecepatan: 1333MHz (PC3-10600)\n• Tegangan: 1.5V\n• ECC / Buffered: Non-ECC, Unbuffered\nCatatan: Pastikan slot laptop mendukung DDR3 1.5V (bukan hanya DDR3L 1.35V).",
     "specs": [
       [
         "Kode FES",
@@ -1788,7 +1788,7 @@
     "category": "Motherboard",
     "title": "AISURIX Motherboard H61 LGA 1155 DDR3 H61 Mainboard Support Nvme",
     "image": "images/motherboard/AISURIX - Motherboard H61 LGA 1155 DDR3.webp",
-    "summary": "Motherboard dari AISURIX ID (Kota Tangerang).",
+    "summary": "AISURIX Motherboard H61 — mainboard desktop soket LGA 1155 dengan dukungan memori DDR3 dan penyimpanan NVMe.\n• Chipset: Intel H61\n• Soket CPU: LGA 1155\n• Memori: Mendukung RAM DDR3\n• Penyimpanan: Mendukung SSD M.2 NVMe\nCatatan: Pastikan kompatibilitas prosesor LGA 1155 dan tipe RAM DDR3 sebelum pembelian.",
     "specs": [
       [
         "Kode FES",
