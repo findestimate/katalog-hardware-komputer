@@ -1060,7 +1060,7 @@
     "category": "RAM (Memory)",
     "title": "AISURIX DDR3 8GB 16GB RAM 1600Mhz 2666Mhz DDR4 3200Mhz Desktop Memory",
     "image": "images/ram/AISURIX - RAM DDR3 - 4.webp",
-    "summary": "Memori desktop (LongDIMM / U-DIMM) merek AISURIX tersedia dalam varian DDR3 dan DDR4 sesuai pilihan:\n• Tipe Memori: DDR3 (1600 MHz / 2666 MHz) atau DDR4 (3200 MHz) sesuai varian\n• Kapasitas: 8GB (sesuai varian yang dipilih)\n• Form Factor: Desktop DIMM / LongDIMM\n• Non-ECC, Unbuffered — cocok untuk upgrade PC desktop kompatibel.\nCatatan: Pastikan motherboard mendukung tipe DDR dan kecepatan varian yang dipilih.",
+    "summary": "Memori PC desktop (LongDIMM) merek AISURIX dengan pilihan varian DDR3 (1600/2666 MHz) dan DDR4 (3200 MHz).",
     "specs": [
       [
         "Kode FES",
@@ -1093,6 +1093,22 @@
       [
         "Varian: AISURIX DDR4 8GB 3200Mhz-LT",
         "Rp 789.999"
+      ],
+      [
+        "Tipe Memori",
+        "DDR3 / DDR4 (sesuai varian)"
+      ],
+      [
+        "Kapasitas",
+        "8GB"
+      ],
+      [
+        "Kecepatan",
+        "1600 MHz / 2666 MHz (DDR3) atau 3200 MHz (DDR4)"
+      ],
+      [
+        "Form Factor",
+        "Desktop DIMM (LongDIMM), Non-ECC Unbuffered"
       ]
     ],
     "priceRange": "Rp 249.999 – Rp 839.999",
@@ -1108,7 +1124,7 @@
     "category": "RAM (Memory)",
     "title": "RAM PC KINGSTON HYPERX FURY DDR4 8GB 2666MHz PC 21300 1.2v ORI RAM GAMING KOMPUTER DDR4 8GB LONGDIMM",
     "image": "images/ram/RAJA RAM - KINGSTON HYPERX FURY DDR4 8GB.webp",
-    "summary": "Kingston HyperX FURY DDR4 8GB 2666MHz (seri HX426C16FB3/8) — memori PC desktop performa tinggi dengan heat spreader low-profile.\n• Kapasitas: 8GB (1x8GB, 1Rx8)\n• Tipe / Form Factor: DDR4 288-Pin DIMM (LongDIMM)\n• Kecepatan: 2666MHz (PC4-21300)\n• CAS Latency / Timing: CL16-18-18\n• Tegangan: 1.2V (hemat daya & suhu rendah)\n• Fitur: Intel XMP 2.0, Plug N Play automatic overclocking\n• Dimensi: 133.35 x 34.1 x 7.2 mm (termasuk heatsink)\n• Suhu Operasi: 0°C s/d +85°C",
+    "summary": "Kingston HyperX FURY DDR4 8GB 2666MHz untuk PC desktop dengan heat spreader low-profile dan dukungan Intel XMP 2.0.",
     "specs": [
       [
         "Kode FES",
@@ -1121,6 +1137,34 @@
       [
         "Lokasi",
         "Kota Jakarta Utara"
+      ],
+      [
+        "Model / Seri",
+        "HX426C16FB3/8"
+      ],
+      [
+        "Kapasitas & Tipe",
+        "8GB (1x8GB, 1Rx8) DDR4 288-Pin DIMM"
+      ],
+      [
+        "Kecepatan",
+        "2666 MHz (PC4-21300)"
+      ],
+      [
+        "Timing / Latency",
+        "CL16-18-18"
+      ],
+      [
+        "Tegangan",
+        "1.2V"
+      ],
+      [
+        "Fitur",
+        "Intel XMP 2.0, Plug N Play automatic overclocking"
+      ],
+      [
+        "Dimensi",
+        "133.35 × 34.1 × 7.2 mm (termasuk heatsink)"
       ]
     ],
     "priceRange": "Rp 860.000",
@@ -1136,7 +1180,7 @@
     "category": "RAM (Memory)",
     "title": "RAM LAPTOP SAMSUNG DDR4 8GB 3200MHz PC 25600 1.2v ORI GAMING RAM SODIMM DDR4 8GB",
     "image": "images/ram/RAJA RAM - SAMSUNG DDR4 8GB 3200MHz sodimm.webp",
-    "summary": "Samsung DDR4 8GB 3200MHz SO-DIMM (PC4-25600) — modul memori OEM untuk laptop/notebook, AIO PC, dan mini PC.\n• Kapasitas: 8GB (1x8GB, 1Rx8)\n• Tipe / Form Factor: DDR4 260-Pin SO-DIMM\n• Kecepatan: 3200MHz (PC4-25600)\n• CAS Latency: CL22\n• Tegangan: 1.2V\n• ECC / Buffered: Non-ECC, Unbuffered",
+    "summary": "Samsung DDR4 8GB 3200MHz SO-DIMM (PC4-25600) untuk upgrade memori laptop, AIO PC, dan mini PC.",
     "specs": [
       [
         "Kode FES",
@@ -1149,6 +1193,26 @@
       [
         "Lokasi",
         "Kota Jakarta Utara"
+      ],
+      [
+        "Kapasitas & Tipe",
+        "8GB (1x8GB, 1Rx8) DDR4 260-Pin SO-DIMM"
+      ],
+      [
+        "Kecepatan",
+        "3200 MHz (PC4-25600)"
+      ],
+      [
+        "CAS Latency",
+        "CL22"
+      ],
+      [
+        "Tegangan",
+        "1.2V"
+      ],
+      [
+        "ECC / Buffered",
+        "Non-ECC, Unbuffered"
       ]
     ],
     "priceRange": "Rp 940.000",
@@ -1164,7 +1228,7 @@
     "category": "RAM (Memory)",
     "title": "KYO KAIZEN Series RAM Laptop DDR5 8GB (1x8GB) 4800Mhz PC 38400 Memory RAM SO-DIMM DDR5 8GB",
     "image": "images/ram/KYO - RAM Laptop DDR5 8GB.webp",
-    "summary": "Serial Terbaru dari RAM KAIZEN CLASSIC.\nRam KAIZEN ini didesain dengan tampilan BARU yang memiliki efek \"STEEL TEXTURE\" dan pola \"MOTHERBOARD CIRCUIT\" sehingga ketika dipasang, RAM KAIZEN dan Motherboard akan sangat pas dan menarik.\nRAM KAIZEN ini juga menggunakan IC CHIPS ORIGINAL dari MERK terkenal seperti ( SAMSUNG, KINGSTON, HYNIX) sehingga sangat menunjang kegunaan untuk GAMING, EDITING, dan produktivitas lai...",
+    "summary": "KYO KAIZEN Series RAM laptop DDR5 8GB 4800MHz SO-DIMM (PC5-38400) generasi baru untuk performa multitasking cepat.",
     "specs": [
       [
         "Kode FES",
@@ -1177,6 +1241,18 @@
       [
         "Lokasi",
         "Kota Jakarta Utara"
+      ],
+      [
+        "Seri",
+        "KYO KAIZEN Classic"
+      ],
+      [
+        "Kapasitas & Tipe",
+        "8GB (1x8GB) DDR5 SO-DIMM"
+      ],
+      [
+        "Kecepatan",
+        "4800 MHz (PC5-38400)"
       ]
     ],
     "priceRange": "Rp 2.179.000",
@@ -1192,7 +1268,7 @@
     "category": "RAM (Memory)",
     "title": "RAM Laptop DDR4 4GB 8GB 16GB 32GB SODIMM PC-19200 21300 25600 2133MHz 2400MHz 2666MHz 3200MHz V-GeN",
     "image": "images/ram/Semua V-GeN - RAM Laptop DDR4 V-GeN.webp",
-    "summary": "Tipe: Platinum\nKapasitas: 4 GB / 8 GB / 16 GB / 32 GB\nKecepatan : 2133MHz / 2400Mhz / 2666MHz / 3200MHz\nChipset : Samsung / Hynix / Micron (Tergantung ketersediaan)\nSlot : DIMM 260 Pin\nType : Unbuffered\nVoltage : 1.2V\nDimensi : 68 x 30 x 2 mm\nBerat : 200gr\nGaransi : Lifetime Warranty (One To One Replacement / Rusak Langsung Tukar Barang)\n\nSebelum melakukan order barang, mohon pastikan terlebih dahulu spesifikasi R...",
+    "summary": "RAM laptop V-GeN seri Platinum DDR4 SO-DIMM dengan pilihan kapasitas 4GB hingga 32GB dan kecepatan 2133–3200MHz.",
     "specs": [
       [
         "Kode FES",
@@ -1229,6 +1305,22 @@
       [
         "Varian: 16GB - 3200MHz",
         "Rp 2.875.651"
+      ],
+      [
+        "Seri",
+        "V-GeN Platinum"
+      ],
+      [
+        "Kapasitas",
+        "4GB / 8GB / 16GB / 32GB (sesuai varian)"
+      ],
+      [
+        "Kecepatan",
+        "2133 / 2400 / 2666 / 3200 MHz (sesuai varian)"
+      ],
+      [
+        "Form Factor",
+        "DDR4 SO-DIMM (Laptop)"
       ]
     ],
     "priceRange": "Rp 580.594 – Rp 2.875.651",
@@ -1244,7 +1336,7 @@
     "category": "RAM (Memory)",
     "title": "RAM PC KINGSTON HYPERX FURY DDR3 8GB 1600MHz PC 12800 1.5v ORI GAMING RAM KOMPUTER DDR3 8GB LONGDIMM",
     "image": "images/ram/RAJA RAM - KINGSTON HYPERX FURY DDR3 8GB.webp",
-    "summary": "Kingston HyperX FURY DDR3 8GB 1600MHz (PC3-12800) — memori PC desktop dengan desain heat spreader asimetris.\n• Kapasitas: 8GB (1x8GB)\n• Tipe / Form Factor: DDR3 240-Pin DIMM (LongDIMM)\n• Kecepatan: 1600MHz (PC3-12800)\n• CAS Latency: CL9-10-9 / CL10 (sesuai standar seri FURY DDR3)\n• Tegangan: 1.5V\n• Fitur: Plug N Play automatic overclocking, Dual Channel compatible\n• Dimensi: 133.35 x 32.8 mm\n• Suhu Operasi: 0°C s/d +85°C",
+    "summary": "Kingston HyperX FURY DDR3 8GB 1600MHz (PC3-12800) untuk PC desktop dengan desain heat spreader asimetris.",
     "specs": [
       [
         "Kode FES",
@@ -1257,6 +1349,30 @@
       [
         "Lokasi",
         "Kota Jakarta Utara"
+      ],
+      [
+        "Kapasitas & Tipe",
+        "8GB (1x8GB) DDR3 240-Pin DIMM"
+      ],
+      [
+        "Kecepatan",
+        "1600 MHz (PC3-12800)"
+      ],
+      [
+        "CAS Latency",
+        "CL9–CL10"
+      ],
+      [
+        "Tegangan",
+        "1.5V"
+      ],
+      [
+        "Fitur",
+        "Plug N Play automatic overclocking, Dual Channel compatible"
+      ],
+      [
+        "Dimensi",
+        "133.35 × 32.8 mm"
       ]
     ],
     "priceRange": "Rp 298.000",
@@ -1272,7 +1388,7 @@
     "category": "RAM (Memory)",
     "title": "[PROMO FREEBIES] TEAM ELITE RAM SODIMM DDR5 8GB 5600MHZ",
     "image": "images/ram/T-FORCE-TEAM ELITE RAM SODIMM DDR5 8GB 5600MHZ.webp",
-    "summary": "TEAMGROUP ELITE DDR5 8GB 5600MHz SO-DIMM (TED58G5600C46A-S016) — memori laptop generasi DDR5 untuk efisiensi daya dan multitasking lebih cepat.\n• Kapasitas: 8GB (1x8GB)\n• Tipe / Form Factor: DDR5 SO-DIMM (30 x 70 mm)\n• Kecepatan: 5600MHz\n• CAS Latency: CL46\n• Tegangan: 1.1V (dilengkapi PMIC terintegrasi)\n• Stabilitas: Mendukung On-Die ECC (koreksi sel DRAM otomatis)\n• Struktur: 32 bank (8 bank group) — akses data lebih optimal dibanding DDR4",
+    "summary": "TEAMGROUP ELITE DDR5 8GB 5600MHz SO-DIMM untuk laptop dengan tegangan rendah 1.1V dan dukungan On-Die ECC.",
     "specs": [
       [
         "Kode FES",
@@ -1285,6 +1401,30 @@
       [
         "Lokasi",
         "Kota Jakarta Utara"
+      ],
+      [
+        "Model / P/N",
+        "TED58G5600C46A-S016"
+      ],
+      [
+        "Kapasitas & Tipe",
+        "8GB (1x8GB) DDR5 SO-DIMM (30 × 70 mm)"
+      ],
+      [
+        "Kecepatan",
+        "5600 MHz"
+      ],
+      [
+        "CAS Latency",
+        "CL46"
+      ],
+      [
+        "Tegangan",
+        "1.1V (PMIC terintegrasi)"
+      ],
+      [
+        "Fitur",
+        "On-Die ECC, 32 bank (8 bank group)"
       ]
     ],
     "priceRange": "Rp 2.470.000",
@@ -1300,7 +1440,7 @@
     "category": "RAM (Memory)",
     "title": "TEAM T-FORCE DELTA RAM LONGDIMM DDR5 16GB (8GBX2) 6000MHZ RGB WHITE",
     "image": "images/ram/Agres - TEAM T-FORCE DELTA RAM LONGDIMM DDR5 16GB.webp",
-    "summary": "Selamat Datang di Agres Komputer Official  \n\nAgres Komputer adalah akun resmi Agres Official di platform Shopee  \n- AMD ONLY! TIDAK BISA DIGUNAKAN DI PROCESSOR INTEL!\n- Baca deskripsi sebelum order  \n- Chat untuk tanya jawab atau cari barang  \n- Barang dijamin 100% Baru, Original, dan Garansi Resmi  \n- Ongkir sudah termasuk asuransi  \n- Jangan lupa video unboxing  \n\nJam Operasional  \nSenin - Minggu : 09.00 - 17.00...",
+    "summary": "TEAM T-FORCE DELTA RGB White DDR5 16GB kit (2×8GB) 6000MHz untuk PC desktop gaming dengan pencahayaan RGB.",
     "specs": [
       [
         "Kode FES",
@@ -1313,6 +1453,22 @@
       [
         "Lokasi",
         "Kota Jakarta Utara"
+      ],
+      [
+        "Kapasitas & Konfigurasi",
+        "16GB (2×8GB Dual Channel Kit)"
+      ],
+      [
+        "Tipe / Form Factor",
+        "DDR5 LongDIMM (Desktop)"
+      ],
+      [
+        "Kecepatan",
+        "6000 MHz"
+      ],
+      [
+        "Warna / Fitur",
+        "White, RGB"
       ]
     ],
     "priceRange": "Rp 4.190.000",
@@ -1328,7 +1484,7 @@
     "category": "RAM (Memory)",
     "title": "RAM LAPTOP SAMSUNG DDR3 8GB 1333MHz PC 10600 1.5v ORI RAM SODIMM DDR3 8GB",
     "image": "images/ram/RAJA RAM - SAMSUNG DDR3 8GB 1333MHz sodimm.webp",
-    "summary": "Samsung DDR3 8GB 1333MHz SO-DIMM (PC3-10600) — modul memori untuk upgrade laptop/notebook DDR3.\n• Kapasitas: 8GB (1x8GB)\n• Tipe / Form Factor: DDR3 204-Pin SO-DIMM\n• Kecepatan: 1333MHz (PC3-10600)\n• Tegangan: 1.5V\n• ECC / Buffered: Non-ECC, Unbuffered\nCatatan: Pastikan slot laptop mendukung DDR3 1.5V (bukan hanya DDR3L 1.35V).",
+    "summary": "Samsung DDR3 8GB 1333MHz SO-DIMM (PC3-10600) 1.5V untuk upgrade laptop dan notebook berplatform DDR3.",
     "specs": [
       [
         "Kode FES",
@@ -1341,6 +1497,26 @@
       [
         "Lokasi",
         "Kota Jakarta Utara"
+      ],
+      [
+        "Kapasitas & Tipe",
+        "8GB (1x8GB) DDR3 204-Pin SO-DIMM"
+      ],
+      [
+        "Kecepatan",
+        "1333 MHz (PC3-10600)"
+      ],
+      [
+        "Tegangan",
+        "1.5V"
+      ],
+      [
+        "ECC / Buffered",
+        "Non-ECC, Unbuffered"
+      ],
+      [
+        "Catatan",
+        "Pastikan slot laptop mendukung DDR3 1.5V"
       ]
     ],
     "priceRange": "Rp 239.000",
@@ -1356,7 +1532,7 @@
     "category": "RAM (Memory)",
     "title": "RAM PC KYO HERITAGE DDR4 16GB (2x8GB) 3200MHz PC 25600 CL18 1.35v 1R ORI RAM KOMPUTER DDR4 8GB LONGDIMM",
     "image": "images/ram/KYO - RAM PC KYO HERITAGE DDR4 16GB.webp",
-    "summary": "Serial Terbaru dari RAM KYO, KYO HERITAGE.\n\"Simfoni Tradisi\"\nLebih dari sekadar memori, ini adalah penghormatan pada akar budaya. Di balik deretan sirkuit canggih,\nterukir siluet Wayang yang melambangkan kebijaksanaan dan ketangguhan.\nTingkatkan performa PC/Komputer Anda dengan sentuhan seni yang tak lekang oleh waktu.\nKarena teknologi terbaik adalah teknologi yang tetap memiliki jiwa.\n\nKenapa harus memilih PRODUK...",
+    "summary": "KYO HERITAGE DDR4 16GB kit (2×8GB) 3200MHz CL18 (PC4-25600) 1.35V untuk PC desktop.",
     "specs": [
       [
         "Kode FES",
@@ -1369,6 +1545,22 @@
       [
         "Lokasi",
         "Kota Jakarta Utara"
+      ],
+      [
+        "Seri",
+        "KYO HERITAGE"
+      ],
+      [
+        "Kapasitas & Konfigurasi",
+        "16GB (2×8GB Dual Channel Kit, 1R)"
+      ],
+      [
+        "Tipe / Kecepatan",
+        "DDR4 3200 MHz (PC4-25600)"
+      ],
+      [
+        "CAS Latency / Tegangan",
+        "CL18 @ 1.35V"
       ]
     ],
     "priceRange": "Rp 2.090.000",
@@ -1384,7 +1576,7 @@
     "category": "Power Supply (PSU)",
     "title": "DeepCool Gamerstorm PF500X - PSU 500W 80+ BRONZE",
     "image": "images/psu/Expert - Gamerstorm PF500X.webp",
-    "summary": "Silakan konfirmasi stock sebelum melakukan pembelian :)\nType: ATX12V V2.52\nProduct Dimensions: 150 × 140 × 86 mm (Width x Length x Height)\nEfficiency Certification:\n80PLUS 230V EU Bronze\nCYBENETICS Bronze\nCYBENETICS A 230V / PPLP 230V Bronze\nFan Size: 120 mm\nFan Bearing: Long-life HYB (Hydraulic Bearing)\nTopology: Active PFC + DC to DC\nCapacitors: Taiwanese and Japanese electrolytic capacitors\nPower Good Signal: 1...",
+    "summary": "Power supply DeepCool Gamerstorm PF500X 500W bersertifikasi 80+ Bronze dengan kipas 120mm HYB dan proteksi lengkap.",
     "specs": [
       [
         "Kode FES",
@@ -1397,6 +1589,34 @@
       [
         "Lokasi",
         "Kota Jakarta Pusat"
+      ],
+      [
+        "Tipe",
+        "ATX12V V2.52"
+      ],
+      [
+        "Daya Output",
+        "500W"
+      ],
+      [
+        "Sertifikasi Efisiensi",
+        "80 PLUS 230V EU Bronze / Cybenetics Bronze (≥88% @ 50% load)"
+      ],
+      [
+        "Dimensi",
+        "150 × 140 × 86 mm"
+      ],
+      [
+        "Kipas",
+        "120 mm HYB (Hydraulic Bearing)"
+      ],
+      [
+        "Topologi",
+        "Active PFC + DC to DC"
+      ],
+      [
+        "Proteksi",
+        "OPP, OVP, OCP, SCP, OTP, UVP, SIP, NLO"
       ]
     ],
     "priceRange": "Rp 595.000",
@@ -1412,7 +1632,7 @@
     "category": "Power Supply (PSU)",
     "title": "ADATA Pylon 650 - PSU 650W 80+ Bronze - PYLON650B-BKCEU",
     "image": "images/psu/Expert - ADATA Pylon 650.webp",
-    "summary": "Garansi Resmi 5 Tahun\n\nSilakan konfirmasi persediaan stok barang terlebih dahulu sebelum melakukan pembelian.\nTerima kasih :)\nDimensions (L x W x H)\n140 x 150 x 86mm\n80 PLUS RATING\nGOLD\nATX Version\nIntel ATX 12V v2.52\nProtections\nOCP / OVP / UVP / OPP / SCP / OTP / NLO / SIP\nCertification\nCE / UKCA / CB / FCC (IC) / EAC / CCC / TUV / cTUVus / RCM / NOM / BSMI / KC\nPFC\n0.99\nInput Voltage\n100V-240V\nInput Current\n10A...",
+    "summary": "Power supply ADATA Pylon 650W bersertifikasi 80+ Bronze dengan desain handal dan garansi resmi 5 tahun.",
     "specs": [
       [
         "Kode FES",
@@ -1425,6 +1645,22 @@
       [
         "Lokasi",
         "Kota Jakarta Pusat"
+      ],
+      [
+        "Model",
+        "PYLON650B-BKCEU"
+      ],
+      [
+        "Daya Output",
+        "650W"
+      ],
+      [
+        "Sertifikasi Efisiensi",
+        "80 PLUS Bronze"
+      ],
+      [
+        "Garansi",
+        "Garansi resmi 5 tahun"
       ]
     ],
     "priceRange": "Rp 869.000",
@@ -1440,7 +1676,7 @@
     "category": "Power Supply (PSU)",
     "title": "DeepCool GamerStorm PQ850G | PSU 850W 80+ GOLD Full Modular ATX 3.1",
     "image": "images/psu/Expert - DeepCool GamerStorm PQ850G.webp",
-    "summary": "Silakan konfirmasi stock sebelum melakukan pembelian :)\nGaransi 10 Tahun\n\nSpecification :\nTotal Output 850W\nType ATX12V V3.1\nProduct Dimensions 150×140×86mm (W x L x H)\nEfficiency certification 80Plus Gold/Cybenetics PLATINUM/PPLP Gold\nFan Size 120×120×25mm (W x L x H)\nFan Bearing FDB (Fluid Dynamic Bearing)\nTopology Active PFC + Half Bridge SRC LLC + DC to DC\nCapacitors Full Japanese Electrolytic Capacitors\nPower...",
+    "summary": "Power supply DeepCool GamerStorm PQ850G 850W 80+ Gold full modular standar ATX 3.1 dengan garansi 10 tahun.",
     "specs": [
       [
         "Kode FES",
@@ -1453,6 +1689,22 @@
       [
         "Lokasi",
         "Kota Jakarta Pusat"
+      ],
+      [
+        "Daya Output",
+        "850W"
+      ],
+      [
+        "Sertifikasi Efisiensi",
+        "80 PLUS Gold"
+      ],
+      [
+        "Standar / Kabel",
+        "ATX 3.1, Full Modular"
+      ],
+      [
+        "Garansi",
+        "Garansi resmi 10 tahun"
       ]
     ],
     "priceRange": "Rp 1.545.000",
@@ -1468,7 +1720,7 @@
     "category": "Power Supply (PSU)",
     "title": "QOOUI Power Supply 500W PSU PC Komputer ATX Fan 12CM Silent CPU 4+4 Pin / PSU QOOUI 550W RGB Gaming Desktop",
     "image": "images/psu/NETRICA - QOOUI psu 500w.webp",
-    "summary": "QOOUI Power Supply 500W merupakan PSU ATX untuk PC / komputer desktop dengan Fan 12CM Low Noise dan CPU Cable 4+4 Pin.\nCocok untuk PC desktop, komputer kantor, komputer rumah, PC rakitan maupun PC gaming dengan kebutuhan daya yang sesuai.\n\n FITUR UTAMA\n* Power Supply 500W\n* Standard ATX 12V\n* Fan Besar 12CM / 120mm\n* Low Noise ±21dBA\n* CPU Cable 4+4 Pin\n* ATX Mainboard 20+4 Pin\n* SATA ×2\n* Molex ×2\n* Flat Cable\n*...",
+    "summary": "Power supply ATX QOOUI 500W/550W untuk PC desktop dengan kipas 120mm low-noise dan konektor CPU 4+4 pin.",
     "specs": [
       [
         "Kode FES",
@@ -1493,6 +1745,18 @@
       [
         "Varian: PSU 550W QOOUI RGB",
         "Rp 255.000"
+      ],
+      [
+        "Tipe",
+        "ATX PC Power Supply"
+      ],
+      [
+        "Kipas",
+        "12 cm Low Noise (tersedia varian RGB)"
+      ],
+      [
+        "Konektor CPU",
+        "4+4 Pin"
       ]
     ],
     "priceRange": "Rp 160.000 – Rp 255.000",
@@ -1508,7 +1772,7 @@
     "category": "Power Supply (PSU)",
     "title": "SEGOTEP AN400W Black (400W 80PLUS WHITE Full Range PSU Flat Cable Non Modular)",
     "image": "images/psu/Acegear - SEGOTEP AN400W Black.webp",
-    "summary": "SEGOTEP AN400W (400W 80PLUS WHITE Full Range PSU Flat Cable Non Modular)\n(SGT-PSU-AN400WFR-B)\n\nAN400W Merupakan PSU 80 plus White yang memiliki standar keamanan yang cukup lengkap, dapat diandalkan untuk PC dengan workload rendah hingga medium dengan prosessor Core i 3- Core i5, Ryzen 3, Ryzen 5, namun masih bisa menghandle GPU kelas menengah seperti RX580, GTX1050TI, GTX1650, dilengkapi pula dengan fitur Full Ran...",
+    "summary": "Power supply SEGOTEP AN400W 400W 80+ White full range dengan kabel flat non-modular.",
     "specs": [
       [
         "Kode FES",
@@ -1521,6 +1785,22 @@
       [
         "Lokasi",
         "Kota Jakarta Pusat"
+      ],
+      [
+        "Model",
+        "SGT-PSU-AN400WFR-B"
+      ],
+      [
+        "Daya Output",
+        "400W"
+      ],
+      [
+        "Sertifikasi Efisiensi",
+        "80 PLUS White (Full Range)"
+      ],
+      [
+        "Kabel",
+        "Flat Cable, Non-Modular"
       ]
     ],
     "priceRange": "Rp 440.000",
@@ -1536,7 +1816,7 @@
     "category": "Power Supply (PSU)",
     "title": "Imperion Power Supply 500W / ATX PSU Versi 2.3 ( PS-S500 )",
     "image": "images/psu/IMPERION - ATX PSU Versi 2.3 PS-S500.webp",
-    "summary": "Imperion PS-S500 sebagai Power Supply 500 watt dengan versi ATX PSU 2.3 artinya PSU ini memiliki tingkat efisiensi yang tinggi hingga 80% mendekati PSU 80 Plus.\n\nCocok digunakan untuk motherboard yang sudah terintegrasi dengan grafis prosesor, kebutuhan Gaming standar. \nCocok juga digunakan dengan VGA Card yang ambil power dari motherboard ( standar supply power dari mobo ke VGA maksimal 75 watt )\n\nPerhatian : Jan...",
+    "summary": "Power supply ATX Imperion PS-S500 500W versi ATX 2.3 untuk kebutuhan PC desktop standar.",
     "specs": [
       [
         "Kode FES",
@@ -1549,6 +1829,18 @@
       [
         "Lokasi",
         "Kota Jakarta Pusat"
+      ],
+      [
+        "Model",
+        "PS-S500"
+      ],
+      [
+        "Daya Output",
+        "500W"
+      ],
+      [
+        "Standar",
+        "ATX Versi 2.3"
       ]
     ],
     "priceRange": "Rp 172.000",
@@ -1564,7 +1856,7 @@
     "category": "Power Supply (PSU)",
     "title": "Inforce Power Supply Superior 500 WATT PSU",
     "image": "images/psu/INFORCE - Superior 500 WATT PSU.webp",
-    "summary": "Black Coating Case \nDimensi : 140x150x80mm\nFan: 8cm Black Fan\nSistem proteksi OVP/OPP/UVP/SCP\nType ATX 12V V 2.31\nSingle input socket\nInput Current : 8a\nInput Voltage : 220v AC\nInput Frekuensi : 47-63hz\nNON-VGA\nOutput Cable:\n- 20+4 Pin x 1 (motherboard connector)\n- 4+4 Pin x 1 (cpu + 12v connector)\n- SATA x3\n- IDE /4pin molex periperal connector x1\nHARAP DIBACA\n- Garansi selama 1 tahun, garansi hanya berlaku untuk...",
+    "summary": "Power supply ATX Inforce Superior 500W dengan casing black coating dan perlindungan tegangan dasar.",
     "specs": [
       [
         "Kode FES",
@@ -1577,6 +1869,26 @@
       [
         "Lokasi",
         "Kota Bandung"
+      ],
+      [
+        "Tipe",
+        "ATX, Black Coating Case"
+      ],
+      [
+        "Daya Output",
+        "500W"
+      ],
+      [
+        "Dimensi",
+        "140 × 150 × 80 mm"
+      ],
+      [
+        "Kipas",
+        "8 cm Black Fan"
+      ],
+      [
+        "Proteksi",
+        "OVP / OPP / UVP / SCP"
       ]
     ],
     "priceRange": "Rp 161.300",
@@ -1592,7 +1904,7 @@
     "category": "Power Supply (PSU)",
     "title": "AISURIX PSU 550W/650W 80PLUS Bronze Power Supply 650W Gaming 550 Watt 80+ Bronze White",
     "image": "images/psu/AISURIX - PSU 550W-650W.webp",
-    "summary": "buatkan deskripsi sesuai spesifikasi resmi",
+    "summary": "Power supply gaming AISURIX 550W/650W bersertifikasi 80+ Bronze (tersedia pilihan daya dan warna sesuai varian).",
     "specs": [
       [
         "Kode FES",
@@ -1617,6 +1929,18 @@
       [
         "Varian: 650W 80+ Black",
         "Rp 558.599"
+      ],
+      [
+        "Daya Output",
+        "550W / 650W (sesuai varian)"
+      ],
+      [
+        "Sertifikasi Efisiensi",
+        "80 PLUS Bronze"
+      ],
+      [
+        "Warna",
+        "Hitam / Putih (sesuai varian)"
       ]
     ],
     "priceRange": "Rp 489.999 – Rp 569.999",
@@ -1632,7 +1956,7 @@
     "category": "Power Supply (PSU)",
     "title": "PSU POWER SUPPLY VARRO 500 WATT PSU Varro 500watt PSU Varro 500 watt",
     "image": "images/psu/PERSADA - PSU Varro 500watt.webp",
-    "summary": "buatkan deskripsi sesuai spesifikasi resmi\nPSU Power Supply Varro 500W\nPower Supply Merk varro\nATX 24Pin + 4pin 12v + konektor sata + konektor molex\nKapasitas : 500W\nFan : 12cm\nGaransi : 1 Tahun",
+    "summary": "Power supply ATX VARRO 500W standar 24-pin untuk perakitan PC desktop kantor maupun harian.",
     "specs": [
       [
         "Kode FES",
@@ -1645,6 +1969,14 @@
       [
         "Lokasi",
         "Kota Tangerang"
+      ],
+      [
+        "Daya Output",
+        "500W"
+      ],
+      [
+        "Konektor Utama",
+        "ATX 24-Pin"
       ]
     ],
     "priceRange": "Rp 157.000",
@@ -1660,7 +1992,7 @@
     "category": "Power Supply (PSU)",
     "title": "PSU RX7 ELECTRA 500W RESMI 1TAHUN",
     "image": "images/psu/Mitraindo88 - PSU RX7 ELECTRA 500W.webp",
-    "summary": "buatkan deskripsi sesuai spesifikasi resmi\nPOWER SUPPLY RX7 500W ELECTRA\nGARANSI 1 TAHUN \nFREE / BONUS : KABEL POWER CPU \nFitur Produk\nPower Supply RX7 500watt ELECTRA\nMemiliki daya yang stabil terhadap komputer\nTidak merusak komponen hardware komputer\nMendukung processor intel dan AMD\nDaya efisiensi hingga 90%\nUntuk menyalurkan arus listrik ke berbagai peralatan computer\nFan : 12 cm\nTingkat Keberisikan : 21dBA\nTe...",
+    "summary": "Power supply ATX RX7 ELECTRA 500W dengan garansi resmi 1 tahun untuk PC desktop.",
     "specs": [
       [
         "Kode FES",
@@ -1673,6 +2005,14 @@
       [
         "Lokasi",
         "Kota Tangerang"
+      ],
+      [
+        "Daya Output",
+        "500W"
+      ],
+      [
+        "Garansi",
+        "Garansi resmi 1 tahun"
       ]
     ],
     "priceRange": "Rp 129.000",
@@ -1687,8 +2027,8 @@
     "id": "x99-motherboard-ddr4-plus-cpu-32-36-40-count-01",
     "category": "Motherboard",
     "title": "X99 Motherboard DDR4 Plus CPU 32/ 36 / 40 Count",
-    "image": "images/motherboard/Raniacell- X99 Motherboard DDR4Raniacell- X99 Motherboard DDR4.webp",
-    "summary": "Siap Rakit Mikrotik x86\n# SMUA VARIAN :\n* Tanpa Ram\n* Tanpa Dom\n* Tanpa Heatsink Fan,\n* Tanpa Casing dan\n*  Tanpa PSU\n\nPilihan Paket :\nPilihan Motherboard x99\nHuanzhi X99 Motherboard TURBO “NEW” Auto ON\nMechanist x99 Motherboard PR9 “NEW” Auto ON\n\nPilihan Processor :\nXeon e5 2683v4 16 core / 32count\nXeon e5 2695v4 18 core / 36 Count\nXeon e5 2673v4 20 Core /40 Count\n\nSILAHKAN DI SESUAIKAN dengan KEBUTUHAN MASING2...",
+    "image": "images/motherboard/Raniacell- X99 Motherboard DDR4.webp",
+    "summary": "Paket motherboard X99 DDR4 beserta prosesor Intel Xeon E5 (pilihan Huanzhi / Machinist), siap rakit server atau MikroTik x86.",
     "specs": [
       [
         "Kode FES",
@@ -1717,6 +2057,22 @@
       [
         "Varian: Huanzhi x99 - E5 2695v4",
         "Rp 1.300.000"
+      ],
+      [
+        "Pilihan Motherboard",
+        "Huanzhi X99 TURBO Auto ON / Machinist X99 PR9 Auto ON"
+      ],
+      [
+        "Pilihan Prosesor",
+        "Intel Xeon E5-2683v4 / E5-2673v4 / E5-2695v4 (sesuai varian)"
+      ],
+      [
+        "Memori",
+        "DDR4"
+      ],
+      [
+        "Kelengkapan",
+        "Hanya motherboard + CPU (tanpa RAM, DOM, heatsink fan, casing, & PSU)"
       ]
     ],
     "priceRange": "Rp 1.070.000 – Rp 1.300.000",
@@ -1732,7 +2088,7 @@
     "category": "Motherboard",
     "title": "Motherboard GIGABYTE B550M DS3H R2 DDR4 M-ATX AM4",
     "image": "images/motherboard/DBKlik - GIGABYTE B550M DS3H R2 DDR4 M-ATX AM4.webp",
-    "summary": "Membeli berarti setuju\nMohon untuk membaca deskripsi barang terlebih dahulu\nSetelah barang diterima wajib di video unboxing. Apabila tidak ada video unboxing, maka kami tidak akan menerima komplain dalam bentuk apapun\nUntuk setiap pembelian unit pecah belah wajib menambahkan bubble + triplek dan asuransi\nApabila tidak menambahkan bubble + triplek dan asuransi maka segala kerusakan dan kehilangan bukan tanggung jaw...",
+    "summary": "Motherboard Micro-ATX GIGABYTE B550M DS3H R2 soket AMD AM4 dengan dukungan memori DDR4.",
     "specs": [
       [
         "Kode FES",
@@ -1745,6 +2101,18 @@
       [
         "Lokasi",
         "Kota Denpasar"
+      ],
+      [
+        "Chipset / Soket",
+        "AMD B550 / AM4"
+      ],
+      [
+        "Form Factor",
+        "Micro-ATX (M-ATX)"
+      ],
+      [
+        "Memori",
+        "DDR4"
       ]
     ],
     "priceRange": "Rp 1.601.000",
@@ -1760,7 +2128,7 @@
     "category": "Motherboard",
     "title": "KYO KAIZEN Motherboard H81 LGA1150 DDR3 H81 Mainboard Mobo H81",
     "image": "images/motherboard/KYO - KAIZEN Motherboard H81 LGA1150 DDR3 H81.webp",
-    "summary": "H81-G573 with Nvme/NGFF slot\t\nCPU\tSupports 4/5th Gen HASWELL  Intel 22nm CPUs  LGA1150\nChipset\tIntel H81 Express Chipset\nMemory\t2*240-pin DDR3 SDRAM slots\nMemory up to 16GB\nSupports dual channal DDR3 1066/1333/1600 MHZ\nI/O interface\t4xUSB2.0\n2xUSB3.0\n1x VGA port\n1x HDMI port\n1x RJ45 port\n1x 3-in-1 Audio port line in/line out/MIC in\n\"Onboard \ninterface\"1x 24-pin ATX power connector \n1x 4-pin ATX 12V power connector...",
+    "summary": "Motherboard KYO KAIZEN H81-G573 soket Intel LGA 1150 DDR3 yang sudah dilengkapi slot M.2 NVMe/NGFF.",
     "specs": [
       [
         "Kode FES",
@@ -1773,6 +2141,22 @@
       [
         "Lokasi",
         "Kota Jakarta Utara"
+      ],
+      [
+        "Model",
+        "H81-G573"
+      ],
+      [
+        "Chipset / Soket",
+        "Intel H81 Express / LGA 1150 (Gen 4/5 Haswell 22nm)"
+      ],
+      [
+        "Memori",
+        "DDR3"
+      ],
+      [
+        "Penyimpanan",
+        "Dilengkapi slot M.2 NVMe / NGFF"
       ]
     ],
     "priceRange": "Rp 505.050",
@@ -1788,7 +2172,7 @@
     "category": "Motherboard",
     "title": "AISURIX Motherboard H61 LGA 1155 DDR3 H61 Mainboard Support Nvme",
     "image": "images/motherboard/AISURIX - Motherboard H61 LGA 1155 DDR3.webp",
-    "summary": "AISURIX Motherboard H61 — mainboard desktop soket LGA 1155 dengan dukungan memori DDR3 dan penyimpanan NVMe.\n• Chipset: Intel H61\n• Soket CPU: LGA 1155\n• Memori: Mendukung RAM DDR3\n• Penyimpanan: Mendukung SSD M.2 NVMe\nCatatan: Pastikan kompatibilitas prosesor LGA 1155 dan tipe RAM DDR3 sebelum pembelian.",
+    "summary": "Motherboard AISURIX H61 soket Intel LGA 1155 DDR3 dengan dukungan SSD M.2 NVMe.",
     "specs": [
       [
         "Kode FES",
@@ -1809,6 +2193,18 @@
       [
         "Varian: H61 - DDR3-8GB-1600MHz",
         "Rp 609.998"
+      ],
+      [
+        "Chipset / Soket",
+        "Intel H61 / LGA 1155"
+      ],
+      [
+        "Memori",
+        "DDR3"
+      ],
+      [
+        "Penyimpanan",
+        "Mendukung M.2 NVMe"
       ]
     ],
     "priceRange": "Rp 329.999 – Rp 609.998",
@@ -1824,7 +2220,7 @@
     "category": "Motherboard",
     "title": "Motherboard RX7 H81 LGA 1150 DDR3 Mainboard H81 SUPPORT NVME",
     "image": "images/motherboard/indolegend91 - Motherboard RX7 H81 LGA 1150 DDR3.webp",
-    "summary": "Kami Ucapkan Terima Kasih kepada seluruh pemakai produk RX7\nSelama 5 tahun Produk RX7 Telah Beredar dan Dipercaya oleh masyarakat sehingga menjadi salah satu brand terpercaya  \n\nProduk RX7 Selalu komitmen :\n1. Tanggung Jawab sesuai Deskripsi\n2. Harga Kompetitif dan Bersaing \n3. Tidak memberikan Janji berlebihan dimana pada waktu nya akan di persulit  \n\nGaransi 1 tahun\n* Free Bublewarp & Plastik Hitam Packing Tebal...",
+    "summary": "Motherboard RX7 H81 soket Intel LGA 1150 DDR3 yang mendukung penyimpanan SSD M.2 NVMe.",
     "specs": [
       [
         "Kode FES",
@@ -1837,6 +2233,18 @@
       [
         "Lokasi",
         "Kota Tangerang"
+      ],
+      [
+        "Chipset / Soket",
+        "Intel H81 / LGA 1150"
+      ],
+      [
+        "Memori",
+        "DDR3"
+      ],
+      [
+        "Penyimpanan",
+        "Mendukung M.2 NVMe"
       ]
     ],
     "priceRange": "Rp 405.000",
@@ -1852,7 +2260,7 @@
     "category": "Motherboard",
     "title": "Motherboard KYO KAIZEN H81 DDR3 Socket LGA 1150 MOBO H81 INTEL 1150 GARANSI RESMI 3 TAHUN",
     "image": "images/motherboard/RAJA RAM - KYO KAIZEN H81 DDR3 LGA 1150.webp",
-    "summary": "#WAJIB DIBACA SEBELUM CHECKOUT\nJANGAN ASAL MEMBELI!\n* WAJIB CEK KOMPATIBILITAS DENGAN LAPTOP/PC ANDA SEBELUM MEMBELI.\nJika TIDAK TAHU / RAGU? CHAT KAMI DULU. JANGAN MENEBAK!\n* SALAH PILIH TIPE/SPESIFIKASI AKIBAT KELALAIAN CUSTOMER = BUKAN TANGGUNG JAWAB TOKO.\n#CHECKOUT = CUSTOMER SUDAH MEMASTIKAN KOMPATIBILITAS PRODUK.\n\nNB:\n•PIN bengkok atau cacat fisik tidak termasuk dalam garansi (garansi hangus).\n•Wajib melakuk...",
+    "summary": "Motherboard KYO KAIZEN H81 soket Intel LGA 1150 DDR3 dengan garansi resmi 3 tahun.",
     "specs": [
       [
         "Kode FES",
@@ -1865,6 +2273,18 @@
       [
         "Lokasi",
         "Kota Jakarta Utara"
+      ],
+      [
+        "Chipset / Soket",
+        "Intel H81 / LGA 1150"
+      ],
+      [
+        "Memori",
+        "DDR3"
+      ],
+      [
+        "Garansi",
+        "Garansi resmi 3 tahun"
       ]
     ],
     "priceRange": "Rp 455.000",
@@ -1880,7 +2300,7 @@
     "category": "Motherboard",
     "title": "Motherboard KYO KAIZEN H110 DDR4 Socket LGA 1151 MOBO H110 INTEL 1151 GARANSI RESMI 3 TAHUN",
     "image": "images/motherboard/RAJA RAM - KYO KAIZEN H110 DDR4 LGA 1151.webp",
-    "summary": "#WAJIB DIBACA SEBELUM CHECKOUT\nJANGAN ASAL MEMBELI!\n* WAJIB CEK KOMPATIBILITAS DENGAN LAPTOP/PC ANDA SEBELUM MEMBELI.\nJika TIDAK TAHU / RAGU? CHAT KAMI DULU. JANGAN MENEBAK!\n* SALAH PILIH TIPE/SPESIFIKASI AKIBAT KELALAIAN CUSTOMER = BUKAN TANGGUNG JAWAB TOKO.\n#CHECKOUT = CUSTOMER SUDAH MEMASTIKAN KOMPATIBILITAS PRODUK.\nNB:\n•PIN bengkok atau cacat fisik tidak termasuk dalam garansi (garansi hangus).\n•Wajib melakuka...",
+    "summary": "Motherboard KYO KAIZEN H110 soket Intel LGA 1151 DDR4 dengan garansi resmi 3 tahun.",
     "specs": [
       [
         "Kode FES",
@@ -1893,6 +2313,18 @@
       [
         "Lokasi",
         "Kota Jakarta Utara"
+      ],
+      [
+        "Chipset / Soket",
+        "Intel H110 / LGA 1151"
+      ],
+      [
+        "Memori",
+        "DDR4"
+      ],
+      [
+        "Garansi",
+        "Garansi resmi 3 tahun"
       ]
     ],
     "priceRange": "Rp 850.000",
@@ -1908,7 +2340,7 @@
     "category": "Motherboard",
     "title": "Digital Alliance Motherboard H81 NVMe DDR3 - LGA1150",
     "image": "images/motherboard/IT-Shop - Alliance H81 NVMe DDR3 LGA 1150.webp",
-    "summary": "SPESIFIKASI DIGITAL ALLIANCE H81 NVME\n[PLATFORM & CPU]\nChipset: Intel H81 / B85 Express\nSocket: LGA1150 (Mendukung Intel Core i7, Core i5, Core i3, Pentium Generasi ke-4 & ke-5)\nForm Factor: Micro-ATX (mATX), 17 × 19 cm\n[POWER DESIGN & VRM]\nVRM: Digital Power Design\nFitur Komponen: Solid Capacitor\nPendingin: Heatsink pada area VRM\n[MEMORI (RAM)]\nTipe Memori: DDR3\nSlot RAM: 2x DDR3 DIMM Slots (Dual Channel)\nKecepat...",
+    "summary": "Motherboard Digital Alliance H81 soket Intel LGA 1150 DDR3 dengan dukungan slot M.2 NVMe.",
     "specs": [
       [
         "Kode FES",
@@ -1921,6 +2353,18 @@
       [
         "Lokasi",
         "Kota Malang"
+      ],
+      [
+        "Chipset / Soket",
+        "Intel H81 / B85 Express — LGA 1150"
+      ],
+      [
+        "Memori",
+        "DDR3"
+      ],
+      [
+        "Penyimpanan",
+        "Mendukung M.2 NVMe"
       ]
     ],
     "priceRange": "Rp 425.000",
@@ -1936,7 +2380,7 @@
     "category": "Motherboard",
     "title": "MAXSUN Challenger B760M D5 Motherboard LGA 1700 Micro ATX KYO Group Motherboard LGA 1700 Micro DDR5",
     "image": "images/motherboard/RAJA RAM - MAXSUN Challenger B760M D5.webp",
-    "summary": "NB:\n- PIN bengkok atau cacat fisik tidak termasuk dalam garansi (garansi hangus).\n- Wajib melakukan video unboxing mulai dari penerimaan barang hingga pengecekan PIN motherboard.\n- Wajib menyertakan Video unboxing tanpa potongan untuk mendukung kelancaran proses klaim garansi.\n- Untuk mempercepat klaim garansi (RMA), harap simpan dus/packaging produk dan invoice pembelian untuk klaim garansi.\n- Jika terdapat kekur...",
+    "summary": "Motherboard Micro-ATX MAXSUN Challenger B760M D5 soket Intel LGA 1700 dengan dukungan memori DDR5.",
     "specs": [
       [
         "Kode FES",
@@ -1949,6 +2393,18 @@
       [
         "Lokasi",
         "Kota Jakarta Utara"
+      ],
+      [
+        "Chipset / Soket",
+        "Intel B760 / LGA 1700"
+      ],
+      [
+        "Form Factor",
+        "Micro-ATX"
+      ],
+      [
+        "Memori",
+        "DDR5"
       ]
     ],
     "priceRange": "Rp 1.510.000",
@@ -1964,7 +2420,7 @@
     "category": "Motherboard",
     "title": "MAXSUN Challenger B650M WIFI V2 AMD AM5 DDR5 mATX Motherboard KYO Group AMD AM5 DDR5 mATX Motherboard",
     "image": "images/motherboard/KYO - MAXSUN Challenger B650M.webp",
-    "summary": "MAXSUN Challenger B650M-WIFI V2\nSpecification: \n*CHIPSET : AMD B650 Chipset  \n*CPU Supports : Supports LGA1718 slot, AMD RYZEN7000 Series  \n*Support : AM5  *MEMORY 2x DDR5, Maximum Memory Capacity 96GB  \n*Memory Support : DDR5 4800MHZ/5200MHZ/OC Memeroy Frequency  \n*ONBOARD GRAPHICS : 1x VGA \n-Support VGA, maximum resolution of 2048x1536 50Hz, 2048x1280 60Hz, 1920x1200 60Hz \n-1x HDMIport -HDMI port supports up to...",
+    "summary": "Motherboard Micro-ATX MAXSUN Challenger B650M WIFI V2 soket AMD AM5 dengan dukungan DDR5 dan Wi-Fi terintegrasi.",
     "specs": [
       [
         "Kode FES",
@@ -1977,6 +2433,18 @@
       [
         "Lokasi",
         "Kota Jakarta Utara"
+      ],
+      [
+        "Chipset / Soket",
+        "AMD B650 / AM5"
+      ],
+      [
+        "Form Factor",
+        "Micro-ATX (mATX)"
+      ],
+      [
+        "Memori & Koneksi",
+        "DDR5, Wi-Fi terintegrasi"
       ]
     ],
     "priceRange": "Rp 1.520.000",
@@ -1992,7 +2460,7 @@
     "category": "Motherboard",
     "title": "MAXSUN B760M I-CAFE D4 Motherboard DDR4 Socket LGA 1700 Micro ATX KYO Group Motherboard INTEL LGA 1700 M-ATX DDR4",
     "image": "images/motherboard/KYO - MAXSUN B760M I-CAFE D4.webp",
-    "summary": "CHIPSET : INTEL B760 High-speed chipset\nCPU : Support for LGA1700 slots The 12th, 13th and 14th Gen Intel Core processors\nMEMORY : 2x DDR4 Socket Support Dual Channel 2133 / 2400 / 2666 / 2933 / 3200 / \n3600 (OC)/ OC+Memory (It depends one the cpu and memory types)\nPower Delivery : 12+1+1 phase 50A Dr.MOS\nSTORAGE : 2x SATA 3.0 ports\nM.2 Slots :\nSlot_A : Supports PCIe 4.0 x4 NVMe Protocol\nSlot_B : Supports PCIe 4.0...",
+    "summary": "Motherboard Micro-ATX MAXSUN B760M I-CAFE D4 soket Intel LGA 1700 DDR4 untuk prosesor Intel Core Gen 12, 13, dan 14.",
     "specs": [
       [
         "Kode FES",
@@ -2005,6 +2473,18 @@
       [
         "Lokasi",
         "Kota Jakarta Utara"
+      ],
+      [
+        "Chipset / Soket",
+        "Intel B760 / LGA 1700 (Gen 12/13/14)"
+      ],
+      [
+        "Form Factor",
+        "Micro-ATX"
+      ],
+      [
+        "Memori",
+        "DDR4"
       ]
     ],
     "priceRange": "Rp 9.999.999",
@@ -2020,7 +2500,7 @@
     "category": "Motherboard",
     "title": "MAXSUN eSport B860M GANK WIFI M-ATX MOTHERBOARD INTEL LGA 1851 DDR5 KYO Group MOTHERBOARD INTEL LGA 1851 DDR5",
     "image": "images/motherboard/KYO - MAXSUN eSport B860M GANK.webp",
-    "summary": "Features :\n*Precision Power: Achieve victory with cutting-edge performance.\n*High-Speed Memory: Supports DDR5 with frequencies up to 8600(OC).\n*Rich Expansion: PCIe 5.0 x16 and multiple M.2 slots for limitless upgrades.\n*Stable Power: 8+1+1 phase with 50A Dr. MOS for reliable performance.\n*Networking Excellence: Intel AX101 Wi-Fi 6 and Bluetooth 5.2 for seamless connectivity.\n*Ultimate Display Support: HDMI 2.0 an...",
+    "summary": "Motherboard Micro-ATX MAXSUN eSport B860M GANK WIFI soket Intel LGA 1851 dengan dukungan DDR5 dan Wi-Fi.",
     "specs": [
       [
         "Kode FES",
@@ -2033,6 +2513,18 @@
       [
         "Lokasi",
         "Kota Jakarta Utara"
+      ],
+      [
+        "Chipset / Soket",
+        "Intel B860 / LGA 1851"
+      ],
+      [
+        "Form Factor",
+        "Micro-ATX (M-ATX)"
+      ],
+      [
+        "Memori & Koneksi",
+        "DDR5, Wi-Fi terintegrasi"
       ]
     ],
     "priceRange": "Rp 1.980.000",
@@ -2048,7 +2540,7 @@
     "category": "Motherboard",
     "title": "MSI MEG Z490 ACE Motherboard Gaming Motherboar with Intel Z490 Chipset LGA 1200 Socket Suprt 10th Gen Core i7 i5 CPU DDR4 128G",
     "image": "images/motherboard/HappyHug - MSI MEG Z490 ACE.webp",
-    "summary": "High-concerned chemical:None\nRAID Suprted:No\nProcessor compatibility:10th Intel Core i3,11th Intel Core i9,11th Intel Core i7,11th Intel Core i3,10th Intel Core i7,10th Intel Core i5,10th Intel Core i9,11th Intel Core i5\nge Scenario:Enthusiast & Overclocking,Gaming,Audio & Video\nBack I/O rts:2x RJ45\nOnboard LAN:2x RJ45\nStorage Interface Type:SATA,M.2 (NVMe)\nNumber of PCI:2\nPCI - E standards:PCI-E 3.0\nNumber Of Mem...",
+    "summary": "Motherboard gaming ATX MSI MEG Z490 ACE soket Intel LGA 1200 untuk prosesor Intel Core generasi 10 dan 11.",
     "specs": [
       [
         "Kode FES",
@@ -2061,6 +2553,14 @@
       [
         "Lokasi",
         "Kota Jakarta Barat"
+      ],
+      [
+        "Chipset / Soket",
+        "Intel Z490 / LGA 1200 (Core Gen 10/11)"
+      ],
+      [
+        "Seri",
+        "MSI MEG Gaming"
       ]
     ],
     "priceRange": "Rp 6.915.617",
@@ -2076,7 +2576,7 @@
     "category": "Motherboard",
     "title": "Motherboard MSI A520M-A PRO / Motherboard AMD AM4",
     "image": "images/motherboard/Blessing - MSI A520M-A PRO.webp",
-    "summary": "WAJIB Membaca CATATAN TOKO\nWAJIB Video Unboxing Paket Sampai Selesai Buka.\nTIDAK Menerima Komplain Tanpa Video Unboxing.\nMembeli Berarti Menyetujui Ketentuan Toko.\nTerimakasih\n--------------------\nTAMBAHAN BUBBLE WRAP\n--------------------\nMotherboard MSI A520M-A PRO\nCPU (MAX SUPPORT) : Support 3rd Gen AMD Ryzen Desktop Processors and AMD Ryzen4000 G-Series Desktop Processors\nSOCKET : AMD Socket AM4\nCHIPSET : AMD A...",
+    "summary": "Motherboard MSI A520M-A PRO soket AMD AM4 untuk perakitan PC harian dan perkantoran yang stabil.",
     "specs": [
       [
         "Kode FES",
@@ -2089,6 +2589,14 @@
       [
         "Lokasi",
         "Kota Denpasar"
+      ],
+      [
+        "Chipset / Soket",
+        "AMD A520 / AM4"
+      ],
+      [
+        "Seri",
+        "MSI PRO"
       ]
     ],
     "priceRange": "Rp 1.129.000",
@@ -2104,7 +2612,7 @@
     "category": "Motherboard",
     "title": "X99-P4 Motherboard Desktop H55 Intel LGA2011-3 Motherboard PC Server Gaming",
     "image": "images/motherboard/Elyahome - H55 Intel LGA2011.webp",
-    "summary": "Model: X99‑P4 V9.01 (Intel H55 chipset)Socket CPU: Intel LGA2011‑3 (mendukung prosesor seri Haswell‑E / Broadwell‑E)\nChipset: Intel H55, bukan X99/C612 seperti di platform dual‑CPU tradisional\nMemori:\n4 slot DDR4 DIMM (dual-channel)\nMendukung hingga 128 GB (dengan frekuensi DDR4 1866/2133/2400 MHz, tergantung CPU)\nPenyimpanan & I/O:\n4 port SATA II (3 Gb/s)\nSlot M.2 NVMe (umumnya 2× slot M.2 2280 PCIe 3.0 x4, kecep...",
+    "summary": "Motherboard desktop/server X99-P4 (V9.01) soket Intel LGA 2011-3 yang mendukung prosesor seri Haswell-E / Broadwell-E.",
     "specs": [
       [
         "Kode FES",
@@ -2117,6 +2625,14 @@
       [
         "Lokasi",
         "Kota Depok"
+      ],
+      [
+        "Model",
+        "X99-P4 V9.01"
+      ],
+      [
+        "Chipset / Soket",
+        "Intel H55 / LGA 2011-3 (Haswell-E / Broadwell-E)"
       ]
     ],
     "priceRange": "Rp 950.000",
