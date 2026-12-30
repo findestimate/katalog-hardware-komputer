@@ -3,8 +3,8 @@
     "id": "x99-motherboard-ddr4-plus-cpu-32-36-40-count-01",
     "category": "Motherboard",
     "title": "X99 Motherboard DDR4 Plus CPU 32/ 36 / 40 Count",
-    "image": "images/motherboard/Raniacell- X99 Motherboard DDR4Raniacell- X99 Motherboard DDR4.webp",
-    "summary": "Siap Rakit Mikrotik x86\n# SMUA VARIAN :\n* Tanpa Ram\n* Tanpa Dom\n* Tanpa Heatsink Fan,\n* Tanpa Casing dan\n*  Tanpa PSU\n\nPilihan Paket :\nPilihan Motherboard x99\nHuanzhi X99 Motherboard TURBO “NEW” Auto ON\nMechanist x99 Motherboard PR9 “NEW” Auto ON\n\nPilihan Processor :\nXeon e5 2683v4 16 core / 32count\nXeon e5 2695v4 18 core / 36 Count\nXeon e5 2673v4 20 Core /40 Count\n\nSILAHKAN DI SESUAIKAN dengan KEBUTUHAN MASING2...",
+    "image": "images/motherboard/Raniacell- X99 Motherboard DDR4.webp",
+    "summary": "Paket motherboard X99 DDR4 beserta prosesor Intel Xeon E5 (pilihan Huanzhi / Machinist), siap rakit server atau MikroTik x86.",
     "specs": [
       [
         "Kode FES",
@@ -33,6 +33,22 @@
       [
         "Varian: Huanzhi x99 - E5 2695v4",
         "Rp 1.300.000"
+      ],
+      [
+        "Pilihan Motherboard",
+        "Huanzhi X99 TURBO Auto ON / Machinist X99 PR9 Auto ON"
+      ],
+      [
+        "Pilihan Prosesor",
+        "Intel Xeon E5-2683v4 / E5-2673v4 / E5-2695v4 (sesuai varian)"
+      ],
+      [
+        "Memori",
+        "DDR4"
+      ],
+      [
+        "Kelengkapan",
+        "Hanya motherboard + CPU (tanpa RAM, DOM, heatsink fan, casing, & PSU)"
       ]
     ],
     "priceRange": "Rp 1.070.000 – Rp 1.300.000",
@@ -48,7 +64,7 @@
     "category": "Motherboard",
     "title": "Motherboard GIGABYTE B550M DS3H R2 DDR4 M-ATX AM4",
     "image": "images/motherboard/DBKlik - GIGABYTE B550M DS3H R2 DDR4 M-ATX AM4.webp",
-    "summary": "Membeli berarti setuju\nMohon untuk membaca deskripsi barang terlebih dahulu\nSetelah barang diterima wajib di video unboxing. Apabila tidak ada video unboxing, maka kami tidak akan menerima komplain dalam bentuk apapun\nUntuk setiap pembelian unit pecah belah wajib menambahkan bubble + triplek dan asuransi\nApabila tidak menambahkan bubble + triplek dan asuransi maka segala kerusakan dan kehilangan bukan tanggung jaw...",
+    "summary": "Motherboard Micro-ATX GIGABYTE B550M DS3H R2 soket AMD AM4 dengan dukungan memori DDR4.",
     "specs": [
       [
         "Kode FES",
@@ -61,6 +77,18 @@
       [
         "Lokasi",
         "Kota Denpasar"
+      ],
+      [
+        "Chipset / Soket",
+        "AMD B550 / AM4"
+      ],
+      [
+        "Form Factor",
+        "Micro-ATX (M-ATX)"
+      ],
+      [
+        "Memori",
+        "DDR4"
       ]
     ],
     "priceRange": "Rp 1.601.000",
@@ -76,7 +104,7 @@
     "category": "Motherboard",
     "title": "KYO KAIZEN Motherboard H81 LGA1150 DDR3 H81 Mainboard Mobo H81",
     "image": "images/motherboard/KYO - KAIZEN Motherboard H81 LGA1150 DDR3 H81.webp",
-    "summary": "H81-G573 with Nvme/NGFF slot\t\nCPU\tSupports 4/5th Gen HASWELL  Intel 22nm CPUs  LGA1150\nChipset\tIntel H81 Express Chipset\nMemory\t2*240-pin DDR3 SDRAM slots\nMemory up to 16GB\nSupports dual channal DDR3 1066/1333/1600 MHZ\nI/O interface\t4xUSB2.0\n2xUSB3.0\n1x VGA port\n1x HDMI port\n1x RJ45 port\n1x 3-in-1 Audio port line in/line out/MIC in\n\"Onboard \ninterface\"1x 24-pin ATX power connector \n1x 4-pin ATX 12V power connector...",
+    "summary": "Motherboard KYO KAIZEN H81-G573 soket Intel LGA 1150 DDR3 yang sudah dilengkapi slot M.2 NVMe/NGFF.",
     "specs": [
       [
         "Kode FES",
@@ -89,6 +117,22 @@
       [
         "Lokasi",
         "Kota Jakarta Utara"
+      ],
+      [
+        "Model",
+        "H81-G573"
+      ],
+      [
+        "Chipset / Soket",
+        "Intel H81 Express / LGA 1150 (Gen 4/5 Haswell 22nm)"
+      ],
+      [
+        "Memori",
+        "DDR3"
+      ],
+      [
+        "Penyimpanan",
+        "Dilengkapi slot M.2 NVMe / NGFF"
       ]
     ],
     "priceRange": "Rp 505.050",
@@ -104,7 +148,7 @@
     "category": "Motherboard",
     "title": "AISURIX Motherboard H61 LGA 1155 DDR3 H61 Mainboard Support Nvme",
     "image": "images/motherboard/AISURIX - Motherboard H61 LGA 1155 DDR3.webp",
-    "summary": "AISURIX Motherboard H61 — mainboard desktop soket LGA 1155 dengan dukungan memori DDR3 dan penyimpanan NVMe.\n• Chipset: Intel H61\n• Soket CPU: LGA 1155\n• Memori: Mendukung RAM DDR3\n• Penyimpanan: Mendukung SSD M.2 NVMe\nCatatan: Pastikan kompatibilitas prosesor LGA 1155 dan tipe RAM DDR3 sebelum pembelian.",
+    "summary": "Motherboard AISURIX H61 soket Intel LGA 1155 DDR3 dengan dukungan SSD M.2 NVMe.",
     "specs": [
       [
         "Kode FES",
@@ -125,6 +169,18 @@
       [
         "Varian: H61 - DDR3-8GB-1600MHz",
         "Rp 609.998"
+      ],
+      [
+        "Chipset / Soket",
+        "Intel H61 / LGA 1155"
+      ],
+      [
+        "Memori",
+        "DDR3"
+      ],
+      [
+        "Penyimpanan",
+        "Mendukung M.2 NVMe"
       ]
     ],
     "priceRange": "Rp 329.999 – Rp 609.998",
@@ -140,7 +196,7 @@
     "category": "Motherboard",
     "title": "Motherboard RX7 H81 LGA 1150 DDR3 Mainboard H81 SUPPORT NVME",
     "image": "images/motherboard/indolegend91 - Motherboard RX7 H81 LGA 1150 DDR3.webp",
-    "summary": "Kami Ucapkan Terima Kasih kepada seluruh pemakai produk RX7\nSelama 5 tahun Produk RX7 Telah Beredar dan Dipercaya oleh masyarakat sehingga menjadi salah satu brand terpercaya  \n\nProduk RX7 Selalu komitmen :\n1. Tanggung Jawab sesuai Deskripsi\n2. Harga Kompetitif dan Bersaing \n3. Tidak memberikan Janji berlebihan dimana pada waktu nya akan di persulit  \n\nGaransi 1 tahun\n* Free Bublewarp & Plastik Hitam Packing Tebal...",
+    "summary": "Motherboard RX7 H81 soket Intel LGA 1150 DDR3 yang mendukung penyimpanan SSD M.2 NVMe.",
     "specs": [
       [
         "Kode FES",
@@ -153,6 +209,18 @@
       [
         "Lokasi",
         "Kota Tangerang"
+      ],
+      [
+        "Chipset / Soket",
+        "Intel H81 / LGA 1150"
+      ],
+      [
+        "Memori",
+        "DDR3"
+      ],
+      [
+        "Penyimpanan",
+        "Mendukung M.2 NVMe"
       ]
     ],
     "priceRange": "Rp 405.000",
@@ -168,7 +236,7 @@
     "category": "Motherboard",
     "title": "Motherboard KYO KAIZEN H81 DDR3 Socket LGA 1150 MOBO H81 INTEL 1150 GARANSI RESMI 3 TAHUN",
     "image": "images/motherboard/RAJA RAM - KYO KAIZEN H81 DDR3 LGA 1150.webp",
-    "summary": "#WAJIB DIBACA SEBELUM CHECKOUT\nJANGAN ASAL MEMBELI!\n* WAJIB CEK KOMPATIBILITAS DENGAN LAPTOP/PC ANDA SEBELUM MEMBELI.\nJika TIDAK TAHU / RAGU? CHAT KAMI DULU. JANGAN MENEBAK!\n* SALAH PILIH TIPE/SPESIFIKASI AKIBAT KELALAIAN CUSTOMER = BUKAN TANGGUNG JAWAB TOKO.\n#CHECKOUT = CUSTOMER SUDAH MEMASTIKAN KOMPATIBILITAS PRODUK.\n\nNB:\n•PIN bengkok atau cacat fisik tidak termasuk dalam garansi (garansi hangus).\n•Wajib melakuk...",
+    "summary": "Motherboard KYO KAIZEN H81 soket Intel LGA 1150 DDR3 dengan garansi resmi 3 tahun.",
     "specs": [
       [
         "Kode FES",
@@ -181,6 +249,18 @@
       [
         "Lokasi",
         "Kota Jakarta Utara"
+      ],
+      [
+        "Chipset / Soket",
+        "Intel H81 / LGA 1150"
+      ],
+      [
+        "Memori",
+        "DDR3"
+      ],
+      [
+        "Garansi",
+        "Garansi resmi 3 tahun"
       ]
     ],
     "priceRange": "Rp 455.000",
@@ -196,7 +276,7 @@
     "category": "Motherboard",
     "title": "Motherboard KYO KAIZEN H110 DDR4 Socket LGA 1151 MOBO H110 INTEL 1151 GARANSI RESMI 3 TAHUN",
     "image": "images/motherboard/RAJA RAM - KYO KAIZEN H110 DDR4 LGA 1151.webp",
-    "summary": "#WAJIB DIBACA SEBELUM CHECKOUT\nJANGAN ASAL MEMBELI!\n* WAJIB CEK KOMPATIBILITAS DENGAN LAPTOP/PC ANDA SEBELUM MEMBELI.\nJika TIDAK TAHU / RAGU? CHAT KAMI DULU. JANGAN MENEBAK!\n* SALAH PILIH TIPE/SPESIFIKASI AKIBAT KELALAIAN CUSTOMER = BUKAN TANGGUNG JAWAB TOKO.\n#CHECKOUT = CUSTOMER SUDAH MEMASTIKAN KOMPATIBILITAS PRODUK.\nNB:\n•PIN bengkok atau cacat fisik tidak termasuk dalam garansi (garansi hangus).\n•Wajib melakuka...",
+    "summary": "Motherboard KYO KAIZEN H110 soket Intel LGA 1151 DDR4 dengan garansi resmi 3 tahun.",
     "specs": [
       [
         "Kode FES",
@@ -209,6 +289,18 @@
       [
         "Lokasi",
         "Kota Jakarta Utara"
+      ],
+      [
+        "Chipset / Soket",
+        "Intel H110 / LGA 1151"
+      ],
+      [
+        "Memori",
+        "DDR4"
+      ],
+      [
+        "Garansi",
+        "Garansi resmi 3 tahun"
       ]
     ],
     "priceRange": "Rp 850.000",
@@ -224,7 +316,7 @@
     "category": "Motherboard",
     "title": "Digital Alliance Motherboard H81 NVMe DDR3 - LGA1150",
     "image": "images/motherboard/IT-Shop - Alliance H81 NVMe DDR3 LGA 1150.webp",
-    "summary": "SPESIFIKASI DIGITAL ALLIANCE H81 NVME\n[PLATFORM & CPU]\nChipset: Intel H81 / B85 Express\nSocket: LGA1150 (Mendukung Intel Core i7, Core i5, Core i3, Pentium Generasi ke-4 & ke-5)\nForm Factor: Micro-ATX (mATX), 17 × 19 cm\n[POWER DESIGN & VRM]\nVRM: Digital Power Design\nFitur Komponen: Solid Capacitor\nPendingin: Heatsink pada area VRM\n[MEMORI (RAM)]\nTipe Memori: DDR3\nSlot RAM: 2x DDR3 DIMM Slots (Dual Channel)\nKecepat...",
+    "summary": "Motherboard Digital Alliance H81 soket Intel LGA 1150 DDR3 dengan dukungan slot M.2 NVMe.",
     "specs": [
       [
         "Kode FES",
@@ -237,6 +329,18 @@
       [
         "Lokasi",
         "Kota Malang"
+      ],
+      [
+        "Chipset / Soket",
+        "Intel H81 / B85 Express — LGA 1150"
+      ],
+      [
+        "Memori",
+        "DDR3"
+      ],
+      [
+        "Penyimpanan",
+        "Mendukung M.2 NVMe"
       ]
     ],
     "priceRange": "Rp 425.000",
@@ -252,7 +356,7 @@
     "category": "Motherboard",
     "title": "MAXSUN Challenger B760M D5 Motherboard LGA 1700 Micro ATX KYO Group Motherboard LGA 1700 Micro DDR5",
     "image": "images/motherboard/RAJA RAM - MAXSUN Challenger B760M D5.webp",
-    "summary": "NB:\n- PIN bengkok atau cacat fisik tidak termasuk dalam garansi (garansi hangus).\n- Wajib melakukan video unboxing mulai dari penerimaan barang hingga pengecekan PIN motherboard.\n- Wajib menyertakan Video unboxing tanpa potongan untuk mendukung kelancaran proses klaim garansi.\n- Untuk mempercepat klaim garansi (RMA), harap simpan dus/packaging produk dan invoice pembelian untuk klaim garansi.\n- Jika terdapat kekur...",
+    "summary": "Motherboard Micro-ATX MAXSUN Challenger B760M D5 soket Intel LGA 1700 dengan dukungan memori DDR5.",
     "specs": [
       [
         "Kode FES",
@@ -265,6 +369,18 @@
       [
         "Lokasi",
         "Kota Jakarta Utara"
+      ],
+      [
+        "Chipset / Soket",
+        "Intel B760 / LGA 1700"
+      ],
+      [
+        "Form Factor",
+        "Micro-ATX"
+      ],
+      [
+        "Memori",
+        "DDR5"
       ]
     ],
     "priceRange": "Rp 1.510.000",
@@ -280,7 +396,7 @@
     "category": "Motherboard",
     "title": "MAXSUN Challenger B650M WIFI V2 AMD AM5 DDR5 mATX Motherboard KYO Group AMD AM5 DDR5 mATX Motherboard",
     "image": "images/motherboard/KYO - MAXSUN Challenger B650M.webp",
-    "summary": "MAXSUN Challenger B650M-WIFI V2\nSpecification: \n*CHIPSET : AMD B650 Chipset  \n*CPU Supports : Supports LGA1718 slot, AMD RYZEN7000 Series  \n*Support : AM5  *MEMORY 2x DDR5, Maximum Memory Capacity 96GB  \n*Memory Support : DDR5 4800MHZ/5200MHZ/OC Memeroy Frequency  \n*ONBOARD GRAPHICS : 1x VGA \n-Support VGA, maximum resolution of 2048x1536 50Hz, 2048x1280 60Hz, 1920x1200 60Hz \n-1x HDMIport -HDMI port supports up to...",
+    "summary": "Motherboard Micro-ATX MAXSUN Challenger B650M WIFI V2 soket AMD AM5 dengan dukungan DDR5 dan Wi-Fi terintegrasi.",
     "specs": [
       [
         "Kode FES",
@@ -293,6 +409,18 @@
       [
         "Lokasi",
         "Kota Jakarta Utara"
+      ],
+      [
+        "Chipset / Soket",
+        "AMD B650 / AM5"
+      ],
+      [
+        "Form Factor",
+        "Micro-ATX (mATX)"
+      ],
+      [
+        "Memori & Koneksi",
+        "DDR5, Wi-Fi terintegrasi"
       ]
     ],
     "priceRange": "Rp 1.520.000",
@@ -308,7 +436,7 @@
     "category": "Motherboard",
     "title": "MAXSUN B760M I-CAFE D4 Motherboard DDR4 Socket LGA 1700 Micro ATX KYO Group Motherboard INTEL LGA 1700 M-ATX DDR4",
     "image": "images/motherboard/KYO - MAXSUN B760M I-CAFE D4.webp",
-    "summary": "CHIPSET : INTEL B760 High-speed chipset\nCPU : Support for LGA1700 slots The 12th, 13th and 14th Gen Intel Core processors\nMEMORY : 2x DDR4 Socket Support Dual Channel 2133 / 2400 / 2666 / 2933 / 3200 / \n3600 (OC)/ OC+Memory (It depends one the cpu and memory types)\nPower Delivery : 12+1+1 phase 50A Dr.MOS\nSTORAGE : 2x SATA 3.0 ports\nM.2 Slots :\nSlot_A : Supports PCIe 4.0 x4 NVMe Protocol\nSlot_B : Supports PCIe 4.0...",
+    "summary": "Motherboard Micro-ATX MAXSUN B760M I-CAFE D4 soket Intel LGA 1700 DDR4 untuk prosesor Intel Core Gen 12, 13, dan 14.",
     "specs": [
       [
         "Kode FES",
@@ -321,6 +449,18 @@
       [
         "Lokasi",
         "Kota Jakarta Utara"
+      ],
+      [
+        "Chipset / Soket",
+        "Intel B760 / LGA 1700 (Gen 12/13/14)"
+      ],
+      [
+        "Form Factor",
+        "Micro-ATX"
+      ],
+      [
+        "Memori",
+        "DDR4"
       ]
     ],
     "priceRange": "Rp 9.999.999",
@@ -336,7 +476,7 @@
     "category": "Motherboard",
     "title": "MAXSUN eSport B860M GANK WIFI M-ATX MOTHERBOARD INTEL LGA 1851 DDR5 KYO Group MOTHERBOARD INTEL LGA 1851 DDR5",
     "image": "images/motherboard/KYO - MAXSUN eSport B860M GANK.webp",
-    "summary": "Features :\n*Precision Power: Achieve victory with cutting-edge performance.\n*High-Speed Memory: Supports DDR5 with frequencies up to 8600(OC).\n*Rich Expansion: PCIe 5.0 x16 and multiple M.2 slots for limitless upgrades.\n*Stable Power: 8+1+1 phase with 50A Dr. MOS for reliable performance.\n*Networking Excellence: Intel AX101 Wi-Fi 6 and Bluetooth 5.2 for seamless connectivity.\n*Ultimate Display Support: HDMI 2.0 an...",
+    "summary": "Motherboard Micro-ATX MAXSUN eSport B860M GANK WIFI soket Intel LGA 1851 dengan dukungan DDR5 dan Wi-Fi.",
     "specs": [
       [
         "Kode FES",
@@ -349,6 +489,18 @@
       [
         "Lokasi",
         "Kota Jakarta Utara"
+      ],
+      [
+        "Chipset / Soket",
+        "Intel B860 / LGA 1851"
+      ],
+      [
+        "Form Factor",
+        "Micro-ATX (M-ATX)"
+      ],
+      [
+        "Memori & Koneksi",
+        "DDR5, Wi-Fi terintegrasi"
       ]
     ],
     "priceRange": "Rp 1.980.000",
@@ -364,7 +516,7 @@
     "category": "Motherboard",
     "title": "MSI MEG Z490 ACE Motherboard Gaming Motherboar with Intel Z490 Chipset LGA 1200 Socket Suprt 10th Gen Core i7 i5 CPU DDR4 128G",
     "image": "images/motherboard/HappyHug - MSI MEG Z490 ACE.webp",
-    "summary": "High-concerned chemical:None\nRAID Suprted:No\nProcessor compatibility:10th Intel Core i3,11th Intel Core i9,11th Intel Core i7,11th Intel Core i3,10th Intel Core i7,10th Intel Core i5,10th Intel Core i9,11th Intel Core i5\nge Scenario:Enthusiast & Overclocking,Gaming,Audio & Video\nBack I/O rts:2x RJ45\nOnboard LAN:2x RJ45\nStorage Interface Type:SATA,M.2 (NVMe)\nNumber of PCI:2\nPCI - E standards:PCI-E 3.0\nNumber Of Mem...",
+    "summary": "Motherboard gaming ATX MSI MEG Z490 ACE soket Intel LGA 1200 untuk prosesor Intel Core generasi 10 dan 11.",
     "specs": [
       [
         "Kode FES",
@@ -377,6 +529,14 @@
       [
         "Lokasi",
         "Kota Jakarta Barat"
+      ],
+      [
+        "Chipset / Soket",
+        "Intel Z490 / LGA 1200 (Core Gen 10/11)"
+      ],
+      [
+        "Seri",
+        "MSI MEG Gaming"
       ]
     ],
     "priceRange": "Rp 6.915.617",
@@ -392,7 +552,7 @@
     "category": "Motherboard",
     "title": "Motherboard MSI A520M-A PRO / Motherboard AMD AM4",
     "image": "images/motherboard/Blessing - MSI A520M-A PRO.webp",
-    "summary": "WAJIB Membaca CATATAN TOKO\nWAJIB Video Unboxing Paket Sampai Selesai Buka.\nTIDAK Menerima Komplain Tanpa Video Unboxing.\nMembeli Berarti Menyetujui Ketentuan Toko.\nTerimakasih\n--------------------\nTAMBAHAN BUBBLE WRAP\n--------------------\nMotherboard MSI A520M-A PRO\nCPU (MAX SUPPORT) : Support 3rd Gen AMD Ryzen Desktop Processors and AMD Ryzen4000 G-Series Desktop Processors\nSOCKET : AMD Socket AM4\nCHIPSET : AMD A...",
+    "summary": "Motherboard MSI A520M-A PRO soket AMD AM4 untuk perakitan PC harian dan perkantoran yang stabil.",
     "specs": [
       [
         "Kode FES",
@@ -405,6 +565,14 @@
       [
         "Lokasi",
         "Kota Denpasar"
+      ],
+      [
+        "Chipset / Soket",
+        "AMD A520 / AM4"
+      ],
+      [
+        "Seri",
+        "MSI PRO"
       ]
     ],
     "priceRange": "Rp 1.129.000",
@@ -420,7 +588,7 @@
     "category": "Motherboard",
     "title": "X99-P4 Motherboard Desktop H55 Intel LGA2011-3 Motherboard PC Server Gaming",
     "image": "images/motherboard/Elyahome - H55 Intel LGA2011.webp",
-    "summary": "Model: X99‑P4 V9.01 (Intel H55 chipset)Socket CPU: Intel LGA2011‑3 (mendukung prosesor seri Haswell‑E / Broadwell‑E)\nChipset: Intel H55, bukan X99/C612 seperti di platform dual‑CPU tradisional\nMemori:\n4 slot DDR4 DIMM (dual-channel)\nMendukung hingga 128 GB (dengan frekuensi DDR4 1866/2133/2400 MHz, tergantung CPU)\nPenyimpanan & I/O:\n4 port SATA II (3 Gb/s)\nSlot M.2 NVMe (umumnya 2× slot M.2 2280 PCIe 3.0 x4, kecep...",
+    "summary": "Motherboard desktop/server X99-P4 (V9.01) soket Intel LGA 2011-3 yang mendukung prosesor seri Haswell-E / Broadwell-E.",
     "specs": [
       [
         "Kode FES",
@@ -433,6 +601,14 @@
       [
         "Lokasi",
         "Kota Depok"
+      ],
+      [
+        "Model",
+        "X99-P4 V9.01"
+      ],
+      [
+        "Chipset / Soket",
+        "Intel H55 / LGA 2011-3 (Haswell-E / Broadwell-E)"
       ]
     ],
     "priceRange": "Rp 950.000",
